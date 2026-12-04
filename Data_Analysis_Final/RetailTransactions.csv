@@ -1,0 +1,1001 @@
+TransactionID,Date,ProductName,Category,Region,SalesChannel,Quantity,UnitPrice,TotalAmount,PaymentMode,CustomerID
+1,2026-02-22,Wireless Earbuds,Electronics,North,Online,4,3574.49,14297.96,Credit Card,1217
+2,2026-01-14,Wireless Earbuds,Electronics,East,Online,4,12683.35,50733.4,Cash,1280
+3,2026-03-23,Cooking Oil,Groceries,South,Offline,1,18994.3,18994.3,Net Banking,1175
+4,2026-02-19,Cookware Set,Home & Kitchen,West,Offline,2,2409.37,4818.74,UPI,1177
+5,2026-07-13,Perfume,Beauty,East,Offline,2,24330.58,48661.16,Credit Card,1283
+6,2026-04-27,Water Bottle,Home & Kitchen,North,Online,2,1241.03,2482.06,UPI,1041
+7,2026-07-06,T-Shirt,Clothing,South,Offline,8,15928.54,127428.32,Cash,1190
+8,2026-05-06,Cookware Set,Home & Kitchen,North,Online,3,13400.08,40200.24,Cash,1237
+9,2026-01-17,Tea Pack,Groceries,West,Offline,1,5803.3,5803.3,UPI,1206
+10,2026-07-22,Mixer Grinder,Home & Kitchen,West,Offline,4,16420.42,65681.68,Net Banking,1074
+11,2026-07-24,Cookware Set,Home & Kitchen,West,Offline,7,22455.79,157190.53,UPI,1113
+12,2026-03-20,Dress,Clothing,South,Online,1,21541.46,21541.46,Cash,1217
+13,2026-10-11,Face Cream,Beauty,South,Offline,8,13274.95,106199.6,Credit Card,1059
+14,2026-08-21,Perfume,Beauty,North,Online,5,10925.65,54628.25,Credit Card,1135
+15,2026-03-24,Shampoo,Beauty,East,Offline,4,3905.7,15622.8,Credit Card,1166
+16,2026-05-04,Rice Bag,Groceries,East,Offline,5,6062.36,30311.8,Credit Card,1044
+17,2026-03-26,Rice Bag,Groceries,West,Online,8,23676.53,189412.24,UPI,1271
+18,2026-12-10,Sunscreen,Beauty,West,Online,5,10034.91,50174.55,UPI,1225
+19,2026-01-11,Sunscreen,Beauty,East,Online,4,1694.24,6776.96,Cash,1113
+20,2026-06-19,Wireless Earbuds,Electronics,East,Online,2,22644.96,45289.92,Credit Card,1264
+21,2026-10-20,Jacket,Clothing,South,Online,3,18111.48,54334.44,Net Banking,1125
+22,2026-07-01,Biscuits,Groceries,West,Online,2,16508.67,33017.34,Net Banking,1211
+23,2026-02-25,Rice Bag,Groceries,East,Online,7,18232.52,127627.64,Cash,1099
+24,2026-08-25,Dress,Clothing,South,Online,7,4668.85,32681.95,Cash,1039
+25,2026-05-02,Sugar,Groceries,East,Online,1,24228.01,24228.01,Cash,1209
+26,2026-01-02,Biscuits,Groceries,West,Offline,1,4199.46,4199.46,Net Banking,1136
+27,2026-04-22,Tea Pack,Groceries,South,Offline,3,4828.46,14485.38,Credit Card,1297
+28,2026-09-15,Face Cream,Beauty,North,Online,1,14646.02,14646.02,Cash,1030
+29,2026-05-01,Face Cream,Beauty,West,Online,2,16912.79,33825.58,Net Banking,1062
+30,2026-10-17,Shampoo,Beauty,East,Online,7,16468.59,115280.13,UPI,1134
+31,2026-11-27,Jacket,Clothing,West,Offline,7,3358.87,23512.09,UPI,1235
+32,2026-04-20,Mixer Grinder,Home & Kitchen,East,Offline,2,1924.19,3848.38,UPI,1068
+33,2026-10-06,Mixer Grinder,Home & Kitchen,West,Offline,5,4027.9,20139.5,UPI,1271
+34,2026-02-24,Bluetooth Speaker,Electronics,North,Online,3,6685.2,20055.6,Cash,1140
+35,2026-05-16,Water Bottle,Home & Kitchen,West,Offline,4,17218.68,68874.72,Net Banking,1129
+36,2026-03-08,Wireless Earbuds,Electronics,South,Offline,1,188.29,188.29,UPI,1083
+37,2026-12-20,Sugar,Groceries,South,Online,2,1973.57,3947.14,Cash,1280
+38,2026-07-06,Laptop,Electronics,West,Offline,3,1141.54,3424.62,Credit Card,1184
+39,2026-03-21,Jeans,Clothing,East,Offline,7,24348.54,170439.78,Cash,1084
+40,2026-07-30,Sneakers,Clothing,East,Online,6,19581.42,117488.52,Cash,1137
+41,2026-08-24,T-Shirt,Clothing,South,Online,8,5638.6,45108.8,UPI,1157
+42,2026-02-05,Jeans,Clothing,East,Online,7,8273.72,57916.04,UPI,1180
+43,2026-05-14,Sunscreen,Beauty,North,Online,2,21938.26,43876.52,Cash,1298
+44,2026-06-10,Mixer Grinder,Home & Kitchen,East,Offline,6,18240.77,109444.62,Net Banking,1262
+45,2026-01-01,Smartwatch,Electronics,West,Offline,1,17748.75,17748.75,Cash,1187
+46,2026-06-03,Rice Bag,Groceries,North,Offline,2,18021.88,36043.76,UPI,1210
+47,2026-07-14,Vacuum Cleaner,Home & Kitchen,North,Online,4,10569.11,42276.44,Cash,1292
+48,2026-10-24,Vacuum Cleaner,Home & Kitchen,East,Offline,5,5333.55,26667.75,UPI,1239
+49,2026-05-26,Biscuits,Groceries,West,Offline,3,16505.38,49516.14,UPI,1048
+50,2026-05-06,Jacket,Clothing,West,Online,3,708.19,2124.57,Net Banking,1038
+51,2026-03-17,Biscuits,Groceries,West,Offline,8,10051.36,80410.88,Credit Card,1055
+52,2026-03-04,Cooking Oil,Groceries,West,Offline,1,13979.4,13979.4,Net Banking,1069
+53,2026-10-08,Sugar,Groceries,North,Offline,7,20781.17,145468.19,Net Banking,1082
+54,2026-09-24,Biscuits,Groceries,North,Online,5,19168.76,95843.8,Net Banking,1123
+55,2026-06-13,Vacuum Cleaner,Home & Kitchen,East,Offline,4,6865.71,27462.84,Credit Card,1071
+56,2026-07-28,Jeans,Clothing,South,Online,4,1699.3,6797.2,UPI,1278
+57,2026-10-27,Biscuits,Groceries,East,Online,7,9797.97,68585.79,Credit Card,1295
+58,2026-08-03,Biscuits,Groceries,East,Offline,5,18861.53,94307.65,Cash,1250
+59,2026-12-09,Jacket,Clothing,South,Offline,1,9782.54,9782.54,Net Banking,1085
+60,2026-08-08,Cooking Oil,Groceries,East,Offline,1,2190.29,2190.29,Cash,1237
+61,2026-06-17,T-Shirt,Clothing,North,Offline,6,5370.34,32222.04,UPI,1195
+62,2026-10-04,Vacuum Cleaner,Home & Kitchen,North,Online,8,582.64,4661.12,Credit Card,1180
+63,2026-01-11,T-Shirt,Clothing,East,Online,4,5064.08,20256.32,Cash,1123
+64,2026-07-08,Sneakers,Clothing,East,Online,8,17516.68,140133.44,Cash,1059
+65,2026-07-12,Jacket,Clothing,East,Online,5,14437.34,72186.7,Net Banking,1102
+66,2026-11-04,Bluetooth Speaker,Electronics,West,Online,5,21272.3,106361.5,Credit Card,1290
+67,2026-06-24,Laptop,Electronics,South,Offline,2,12698.42,25396.84,Credit Card,1216
+68,2026-08-11,Rice Bag,Groceries,South,Offline,8,17711.99,141695.92,Cash,1268
+69,2026-10-31,Water Bottle,Home & Kitchen,South,Offline,7,20660.79,144625.53,UPI,1166
+70,2026-10-19,T-Shirt,Clothing,North,Offline,4,18786.86,75147.44,Net Banking,1173
+71,2026-05-13,Smartwatch,Electronics,North,Online,8,5381.78,43054.24,UPI,1144
+72,2026-07-28,Perfume,Beauty,East,Online,2,6109.77,12219.54,Net Banking,1285
+73,2026-04-24,Sneakers,Clothing,South,Offline,1,2417.03,2417.03,Net Banking,1125
+74,2026-10-09,Water Bottle,Home & Kitchen,North,Offline,6,10695.04,64170.24,UPI,1181
+75,2026-04-09,Tea Pack,Groceries,North,Offline,4,3104.33,12417.32,UPI,1062
+76,2026-10-29,Shampoo,Beauty,West,Online,8,6984.84,55878.72,UPI,1052
+77,2026-12-29,Jacket,Clothing,West,Offline,3,7626.46,22879.38,Cash,1141
+78,2026-01-07,Wireless Earbuds,Electronics,North,Online,8,2654.43,21235.44,UPI,1241
+79,2026-09-02,Biscuits,Groceries,North,Online,1,6386.71,6386.71,Credit Card,1034
+80,2026-10-16,Biscuits,Groceries,East,Online,3,3815.02,11445.06,UPI,1044
+81,2026-08-15,T-Shirt,Clothing,South,Online,7,11317.81,79224.67,UPI,1220
+82,2026-05-16,Water Bottle,Home & Kitchen,East,Online,4,15675.32,62701.28,Credit Card,1081
+83,2026-12-19,Jeans,Clothing,East,Online,1,10272.09,10272.09,Net Banking,1150
+84,2026-04-30,Smartphone,Electronics,North,Offline,8,1872.38,14979.04,UPI,1102
+85,2026-02-06,Rice Bag,Groceries,West,Online,5,20683.12,103415.6,Credit Card,1085
+86,2026-06-05,Water Bottle,Home & Kitchen,North,Offline,2,11770.58,23541.16,Net Banking,1140
+87,2026-08-10,Lipstick,Beauty,South,Offline,2,14991.11,29982.22,UPI,1129
+88,2026-03-31,Wireless Earbuds,Electronics,West,Online,5,14448.55,72242.75,Net Banking,1266
+89,2026-08-29,Tea Pack,Groceries,West,Offline,8,24229.48,193835.84,UPI,1210
+90,2026-09-11,Bedsheet,Home & Kitchen,East,Online,6,10349.96,62099.76,UPI,1206
+91,2026-03-01,Face Cream,Beauty,South,Online,6,6384.73,38308.38,Net Banking,1264
+92,2026-07-05,Bluetooth Speaker,Electronics,South,Offline,1,4770.81,4770.81,Net Banking,1227
+93,2026-12-24,Smartphone,Electronics,North,Online,5,11009.09,55045.45,Net Banking,1063
+94,2026-10-10,Bluetooth Speaker,Electronics,West,Online,5,13815.89,69079.45,Net Banking,1048
+95,2026-05-30,T-Shirt,Clothing,South,Online,3,12509.55,37528.65,UPI,1213
+96,2026-11-03,Biscuits,Groceries,West,Offline,3,9651.29,28953.87,Cash,1036
+97,2026-06-02,Vacuum Cleaner,Home & Kitchen,North,Offline,1,7142.69,7142.69,Net Banking,1077
+98,2026-10-06,Sugar,Groceries,South,Offline,6,13842.74,83056.44,Net Banking,1234
+99,2026-07-30,Cookware Set,Home & Kitchen,West,Offline,4,21414.72,85658.88,Credit Card,1163
+100,2026-03-06,Biscuits,Groceries,South,Online,8,24124.13,192993.04,UPI,1052
+101,2026-12-02,Rice Bag,Groceries,South,Online,3,10308.47,30925.41,Cash,1039
+102,2026-12-12,Tea Pack,Groceries,North,Offline,2,21308.96,42617.92,Net Banking,1163
+103,2026-05-28,Sugar,Groceries,East,Online,4,15815.91,63263.64,Cash,1047
+104,2026-01-15,Rice Bag,Groceries,East,Offline,3,17380.63,52141.89,Credit Card,1167
+105,2026-09-29,Laptop,Electronics,North,Offline,7,3724.69,26072.83,Net Banking,1290
+106,2026-05-04,Jeans,Clothing,West,Online,7,15530.79,108715.53,Net Banking,1299
+107,2026-01-05,Jeans,Clothing,South,Offline,8,6457.64,51661.12,Net Banking,1148
+108,2026-06-03,Shampoo,Beauty,East,Offline,6,24692.53,148155.18,Net Banking,1129
+109,2026-07-15,Tea Pack,Groceries,West,Offline,8,2755.67,22045.36,UPI,1295
+110,2026-12-18,Bedsheet,Home & Kitchen,East,Offline,5,301.64,1508.2,Credit Card,1255
+111,2026-12-14,Cookware Set,Home & Kitchen,North,Online,4,15560.19,62240.76,Cash,1050
+112,2026-02-16,Laptop,Electronics,South,Online,6,18335.76,110014.56,UPI,1168
+113,2026-05-20,Cooking Oil,Groceries,West,Online,6,13318.22,79909.32,Cash,1132
+114,2026-03-14,Tea Pack,Groceries,North,Online,8,24076.04,192608.32,Cash,1204
+115,2026-03-05,Perfume,Beauty,East,Offline,1,6685.02,6685.02,Net Banking,1189
+116,2026-08-30,Water Bottle,Home & Kitchen,South,Offline,2,16903.43,33806.86,Credit Card,1288
+117,2026-06-04,Water Bottle,Home & Kitchen,West,Online,8,22743.75,181950.0,Net Banking,1060
+118,2026-05-01,T-Shirt,Clothing,East,Offline,8,2991.4,23931.2,Cash,1199
+119,2026-09-08,Tea Pack,Groceries,South,Online,7,16407.56,114852.92,Net Banking,1144
+120,2026-07-05,Laptop,Electronics,West,Offline,8,23768.82,190150.56,Credit Card,1189
+121,2026-03-04,Perfume,Beauty,East,Offline,5,4826.23,24131.15,Net Banking,1047
+122,2026-03-06,Dress,Clothing,East,Online,6,6164.87,36989.22,Cash,1036
+123,2026-11-02,Shampoo,Beauty,West,Online,6,19381.78,116290.68,Credit Card,1142
+124,2026-01-14,Jeans,Clothing,North,Online,2,16560.34,33120.68,Cash,1008
+125,2026-03-06,Cookware Set,Home & Kitchen,North,Online,3,6707.65,20122.95,Net Banking,1270
+126,2026-02-25,Wireless Earbuds,Electronics,South,Offline,6,12879.63,77277.78,Net Banking,1258
+127,2026-01-16,Dress,Clothing,East,Offline,8,16119.18,128953.44,Credit Card,1246
+128,2026-02-11,Biscuits,Groceries,East,Offline,8,1929.92,15439.36,UPI,1076
+129,2026-09-29,Smartphone,Electronics,North,Offline,7,24866.23,174063.61,UPI,1233
+130,2026-11-30,Lipstick,Beauty,South,Online,2,21334.54,42669.08,Cash,1221
+131,2026-02-18,Cooking Oil,Groceries,South,Offline,8,10028.38,80227.04,UPI,1219
+132,2026-02-13,Bedsheet,Home & Kitchen,North,Online,8,1771.62,14172.96,Credit Card,1222
+133,2026-07-30,Laptop,Electronics,West,Online,6,16783.33,100699.98,UPI,1217
+134,2026-04-19,Laptop,Electronics,North,Offline,2,14490.17,28980.34,Cash,1247
+135,2026-10-21,T-Shirt,Clothing,North,Offline,2,19088.88,38177.76,Cash,1220
+136,2026-12-26,Lipstick,Beauty,East,Offline,1,4592.36,4592.36,UPI,1174
+137,2026-11-21,Mixer Grinder,Home & Kitchen,West,Online,7,1832.68,12828.76,Credit Card,1047
+138,2026-07-09,Shampoo,Beauty,South,Offline,8,8588.31,68706.48,UPI,1167
+139,2026-11-13,Lipstick,Beauty,East,Online,3,4019.51,12058.53,Credit Card,1042
+140,2026-04-21,Vacuum Cleaner,Home & Kitchen,South,Offline,8,10413.18,83305.44,Credit Card,1177
+141,2026-07-22,Rice Bag,Groceries,North,Offline,5,1230.89,6154.45,Credit Card,1004
+142,2026-03-03,Jacket,Clothing,West,Online,5,7307.23,36536.15,Credit Card,1255
+143,2026-12-09,Cooking Oil,Groceries,West,Offline,4,12556.53,50226.12,UPI,1037
+144,2026-06-10,Rice Bag,Groceries,South,Online,8,23036.94,184295.52,Net Banking,1294
+145,2026-06-16,Biscuits,Groceries,North,Online,7,619.33,4335.31,Cash,1236
+146,2026-07-25,Mixer Grinder,Home & Kitchen,South,Online,4,10948.35,43793.4,Credit Card,1203
+147,2026-11-21,Bedsheet,Home & Kitchen,West,Offline,3,2001.85,6005.55,Credit Card,1272
+148,2026-03-16,Shampoo,Beauty,North,Offline,3,5983.09,17949.27,UPI,1102
+149,2026-11-18,Dress,Clothing,West,Online,3,23787.17,71361.51,Net Banking,1238
+150,2026-02-04,Lipstick,Beauty,South,Offline,6,3858.84,23153.04,Net Banking,1227
+151,2026-08-20,Bedsheet,Home & Kitchen,East,Offline,2,7829.16,15658.32,Credit Card,1030
+152,2026-10-11,Bedsheet,Home & Kitchen,East,Online,7,11621.52,81350.64,Credit Card,1231
+153,2026-08-19,Shampoo,Beauty,North,Offline,3,23947.29,71841.87,Credit Card,1176
+154,2026-08-13,Bluetooth Speaker,Electronics,West,Online,4,17719.78,70879.12,Cash,1187
+155,2026-01-27,Bedsheet,Home & Kitchen,South,Offline,6,17004.55,102027.3,UPI,1034
+156,2026-12-03,Mixer Grinder,Home & Kitchen,South,Offline,5,18120.97,90604.85,Cash,1171
+157,2026-12-24,Bluetooth Speaker,Electronics,West,Offline,5,24195.64,120978.2,Net Banking,1067
+158,2026-12-10,Face Cream,Beauty,North,Offline,6,20348.3,122089.8,Credit Card,1217
+159,2026-04-20,Perfume,Beauty,East,Offline,5,4588.55,22942.75,UPI,1249
+160,2026-02-21,Jeans,Clothing,West,Online,2,7465.22,14930.44,Credit Card,1173
+161,2026-12-21,Shampoo,Beauty,South,Online,3,4603.06,13809.18,Cash,1225
+162,2026-08-18,Smartwatch,Electronics,North,Online,8,15303.83,122430.64,Cash,1274
+163,2026-10-20,Jacket,Clothing,South,Online,6,16989.84,101939.04,Net Banking,1237
+164,2026-03-12,Vacuum Cleaner,Home & Kitchen,South,Online,4,20051.35,80205.4,UPI,1027
+165,2026-03-24,Tea Pack,Groceries,East,Online,5,2188.49,10942.45,UPI,1231
+166,2026-06-28,Shampoo,Beauty,South,Online,4,20435.91,81743.64,Credit Card,1213
+167,2026-07-11,Smartwatch,Electronics,North,Online,7,24863.68,174045.76,Cash,1015
+168,2026-08-30,Mixer Grinder,Home & Kitchen,North,Online,3,1053.75,3161.25,Cash,1241
+169,2026-03-18,Sugar,Groceries,East,Online,1,6472.51,6472.51,Net Banking,1057
+170,2026-11-24,Cookware Set,Home & Kitchen,North,Online,1,6037.14,6037.14,Net Banking,1033
+171,2026-01-01,Smartwatch,Electronics,East,Online,3,7352.67,22058.01,UPI,1124
+172,2026-09-27,Sunscreen,Beauty,West,Online,6,1785.22,10711.32,Credit Card,1200
+173,2026-07-02,Rice Bag,Groceries,South,Offline,5,18708.18,93540.9,Credit Card,1177
+174,2026-06-23,T-Shirt,Clothing,North,Online,1,8872.25,8872.25,Cash,1238
+175,2026-04-14,Cooking Oil,Groceries,West,Online,8,1020.9,8167.2,Credit Card,1103
+176,2026-11-28,Laptop,Electronics,North,Offline,8,6407.51,51260.08,Cash,1147
+177,2026-08-12,Mixer Grinder,Home & Kitchen,North,Offline,2,20003.63,40007.26,Net Banking,1226
+178,2026-09-23,Tea Pack,Groceries,West,Offline,8,9246.94,73975.52,UPI,1043
+179,2026-02-10,Rice Bag,Groceries,South,Online,5,8098.16,40490.8,UPI,1152
+180,2026-01-22,Vacuum Cleaner,Home & Kitchen,South,Online,8,8853.52,70828.16,UPI,1223
+181,2026-12-14,Mixer Grinder,Home & Kitchen,East,Offline,6,12875.84,77255.04,Cash,1016
+182,2026-11-27,Dress,Clothing,South,Online,3,1774.11,5322.33,UPI,1186
+183,2026-07-10,Sugar,Groceries,East,Online,8,23725.71,189805.68,Net Banking,1040
+184,2026-05-08,Shampoo,Beauty,North,Offline,6,16274.06,97644.36,Credit Card,1014
+185,2026-12-27,Sneakers,Clothing,South,Online,5,19396.62,96983.1,Net Banking,1110
+186,2026-02-07,Perfume,Beauty,South,Online,2,3479.64,6959.28,Net Banking,1089
+187,2026-05-29,Rice Bag,Groceries,North,Offline,2,13794.93,27589.86,UPI,1081
+188,2026-05-02,Jacket,Clothing,West,Online,4,19822.44,79289.76,Net Banking,1014
+189,2026-02-14,Water Bottle,Home & Kitchen,North,Offline,3,15337.51,46012.53,Credit Card,1159
+190,2026-06-12,Biscuits,Groceries,South,Offline,2,3220.64,6441.28,Credit Card,1231
+191,2026-03-08,Sugar,Groceries,North,Online,3,19217.76,57653.28,Net Banking,1258
+192,2026-12-30,Wireless Earbuds,Electronics,West,Offline,3,4132.98,12398.94,Cash,1178
+193,2026-10-10,Perfume,Beauty,East,Offline,4,15912.92,63651.68,UPI,1065
+194,2026-11-16,Water Bottle,Home & Kitchen,East,Online,3,4362.9,13088.7,UPI,1289
+195,2026-10-20,Wireless Earbuds,Electronics,East,Online,5,16313.14,81565.7,Net Banking,1016
+196,2026-12-17,Sugar,Groceries,North,Offline,8,6197.46,49579.68,Net Banking,1153
+197,2026-08-26,Rice Bag,Groceries,East,Online,8,10448.98,83591.84,Cash,1175
+198,2026-03-08,Shampoo,Beauty,North,Offline,6,24386.82,146320.92,UPI,1264
+199,2026-08-19,Face Cream,Beauty,North,Online,8,3150.8,25206.4,Cash,1073
+200,2026-03-23,Wireless Earbuds,Electronics,North,Offline,7,6281.93,43973.51,UPI,1296
+201,2026-06-07,Cookware Set,Home & Kitchen,West,Offline,8,12519.12,100152.96,Net Banking,1012
+202,2026-01-25,Smartwatch,Electronics,South,Online,4,14625.27,58501.08,Credit Card,1145
+203,2026-08-09,Sugar,Groceries,South,Offline,1,21194.59,21194.59,Cash,1136
+204,2026-10-15,Vacuum Cleaner,Home & Kitchen,North,Online,7,1373.83,9616.81,Cash,1186
+205,2026-05-24,Perfume,Beauty,East,Offline,8,19133.66,153069.28,Credit Card,1066
+206,2026-04-12,Smartwatch,Electronics,North,Offline,6,18898.63,113391.78,Net Banking,1257
+207,2026-09-23,Wireless Earbuds,Electronics,East,Online,6,20118.75,120712.5,Net Banking,1077
+208,2026-11-12,Lipstick,Beauty,West,Offline,6,4146.3,24877.8,UPI,1173
+209,2026-07-08,Lipstick,Beauty,South,Offline,8,20412.15,163297.2,UPI,1057
+210,2026-12-02,Sugar,Groceries,North,Online,8,6711.71,53693.68,Cash,1027
+211,2026-05-05,Sunscreen,Beauty,West,Offline,3,20559.37,61678.11,Credit Card,1294
+212,2026-07-31,Smartphone,Electronics,East,Offline,6,10527.63,63165.78,Cash,1211
+213,2026-10-15,Lipstick,Beauty,South,Online,3,13015.21,39045.63,UPI,1245
+214,2026-06-25,Sunscreen,Beauty,North,Online,8,22811.89,182495.12,UPI,1136
+215,2026-04-26,Sunscreen,Beauty,West,Online,5,13996.36,69981.8,UPI,1148
+216,2026-05-21,Sneakers,Clothing,North,Offline,6,14056.14,84336.84,UPI,1063
+217,2026-03-16,Lipstick,Beauty,South,Offline,6,23869.76,143218.56,UPI,1022
+218,2026-04-20,Mixer Grinder,Home & Kitchen,North,Offline,5,18708.73,93543.65,Cash,1276
+219,2026-10-28,Water Bottle,Home & Kitchen,North,Online,2,15430.36,30860.72,Cash,1125
+220,2026-06-19,Bluetooth Speaker,Electronics,West,Online,1,2594.93,2594.93,Net Banking,1052
+221,2026-04-13,T-Shirt,Clothing,West,Offline,8,11988.47,95907.76,UPI,1165
+222,2026-03-31,Mixer Grinder,Home & Kitchen,East,Online,1,22839.42,22839.42,Net Banking,1091
+223,2026-01-05,Smartwatch,Electronics,South,Online,5,21930.9,109654.5,UPI,1291
+224,2026-10-06,Face Cream,Beauty,North,Offline,8,24728.58,197828.64,Net Banking,1069
+225,2026-08-23,Sunscreen,Beauty,North,Online,2,8334.03,16668.06,UPI,1096
+226,2026-11-24,Laptop,Electronics,North,Online,3,15312.77,45938.31,Net Banking,1219
+227,2026-03-13,Perfume,Beauty,East,Offline,2,4701.05,9402.1,Net Banking,1166
+228,2026-05-17,T-Shirt,Clothing,North,Offline,4,11223.71,44894.84,UPI,1155
+229,2026-02-01,Lipstick,Beauty,East,Offline,6,17349.94,104099.64,Credit Card,1239
+230,2026-06-01,Cookware Set,Home & Kitchen,South,Offline,2,16003.91,32007.82,UPI,1114
+231,2026-11-07,Jeans,Clothing,South,Online,8,18718.6,149748.8,UPI,1213
+232,2026-09-28,Sunscreen,Beauty,West,Online,2,13185.12,26370.24,UPI,1040
+233,2026-09-24,Face Cream,Beauty,East,Online,3,4196.98,12590.94,Net Banking,1060
+234,2026-08-21,Dress,Clothing,South,Online,8,20236.43,161891.44,Cash,1263
+235,2026-07-22,Biscuits,Groceries,East,Offline,5,18109.67,90548.35,UPI,1002
+236,2026-02-02,Dress,Clothing,East,Online,7,8678.77,60751.39,Credit Card,1036
+237,2026-11-25,Rice Bag,Groceries,North,Offline,3,19247.4,57742.2,Net Banking,1192
+238,2026-12-05,Biscuits,Groceries,South,Offline,2,17099.99,34199.98,Cash,1179
+239,2026-01-12,Smartphone,Electronics,South,Online,4,20887.06,83548.24,UPI,1238
+240,2026-03-21,Sunscreen,Beauty,South,Online,4,11569.57,46278.28,UPI,1097
+241,2026-02-21,Wireless Earbuds,Electronics,South,Online,4,5231.43,20925.72,Credit Card,1229
+242,2026-10-04,Face Cream,Beauty,West,Online,7,11030.17,77211.19,Cash,1029
+243,2026-12-11,Dress,Clothing,North,Online,6,14479.12,86874.72,UPI,1122
+244,2026-10-13,Cookware Set,Home & Kitchen,West,Offline,5,6951.33,34756.65,Cash,1219
+245,2026-06-13,Sunscreen,Beauty,East,Offline,7,19666.53,137665.71,Net Banking,1210
+246,2026-04-26,Jacket,Clothing,South,Online,8,6100.11,48800.88,UPI,1074
+247,2026-05-11,Rice Bag,Groceries,South,Offline,3,9771.63,29314.89,Cash,1170
+248,2026-07-13,Smartwatch,Electronics,North,Online,4,1383.26,5533.04,Credit Card,1038
+249,2026-06-20,Dress,Clothing,West,Offline,4,21749.9,86999.6,UPI,1008
+250,2026-12-27,Jeans,Clothing,East,Offline,4,17421.09,69684.36,Cash,1204
+251,2026-11-29,Dress,Clothing,North,Offline,7,11709.64,81967.48,UPI,1158
+252,2026-08-29,Bedsheet,Home & Kitchen,South,Offline,2,20090.13,40180.26,UPI,1105
+253,2026-01-09,Bedsheet,Home & Kitchen,South,Online,4,18557.18,74228.72,UPI,1284
+254,2026-04-28,Lipstick,Beauty,South,Offline,3,4985.18,14955.54,Net Banking,1292
+255,2026-11-25,Sneakers,Clothing,North,Offline,8,24166.06,193328.48,Net Banking,1236
+256,2026-10-05,Jacket,Clothing,West,Online,8,4682.79,37462.32,Credit Card,1269
+257,2026-11-19,Wireless Earbuds,Electronics,East,Online,7,3523.54,24664.78,Cash,1035
+258,2026-11-23,T-Shirt,Clothing,West,Offline,6,1605.21,9631.26,Net Banking,1250
+259,2026-05-21,Wireless Earbuds,Electronics,South,Online,1,13282.5,13282.5,UPI,1009
+260,2026-05-04,Sunscreen,Beauty,West,Online,2,13157.2,26314.4,Cash,1270
+261,2026-07-27,Bedsheet,Home & Kitchen,North,Offline,2,9388.98,18777.96,Net Banking,1290
+262,2026-07-14,Jeans,Clothing,North,Online,1,2428.16,2428.16,Net Banking,1283
+263,2026-08-11,Rice Bag,Groceries,East,Online,2,12546.47,25092.94,UPI,1290
+264,2026-12-21,Bluetooth Speaker,Electronics,East,Online,4,22541.7,90166.8,Net Banking,1139
+265,2026-06-11,Wireless Earbuds,Electronics,North,Online,3,23226.28,69678.84,Credit Card,1107
+266,2026-05-04,Shampoo,Beauty,South,Online,5,4145.01,20725.05,Net Banking,1277
+267,2026-08-12,Vacuum Cleaner,Home & Kitchen,West,Online,6,1437.04,8622.24,Cash,1039
+268,2026-08-19,Water Bottle,Home & Kitchen,South,Offline,1,15889.66,15889.66,Net Banking,1117
+269,2026-12-05,Water Bottle,Home & Kitchen,South,Offline,3,17024.4,51073.2,Net Banking,1044
+270,2026-07-14,Perfume,Beauty,West,Online,2,6772.5,13545.0,Cash,1200
+271,2026-08-16,Bedsheet,Home & Kitchen,East,Online,1,23579.71,23579.71,UPI,1139
+272,2026-10-12,Smartphone,Electronics,East,Online,7,11276.21,78933.47,Net Banking,1053
+273,2026-01-07,Wireless Earbuds,Electronics,North,Online,6,21606.58,129639.48,UPI,1212
+274,2026-05-18,Rice Bag,Groceries,West,Online,7,4320.59,30244.13,UPI,1138
+275,2026-06-03,Cooking Oil,Groceries,East,Online,7,6971.45,48800.15,Net Banking,1040
+276,2026-03-11,Bedsheet,Home & Kitchen,West,Offline,4,11500.75,46003.0,UPI,1004
+277,2026-11-30,Tea Pack,Groceries,South,Offline,8,8434.93,67479.44,Cash,1154
+278,2026-07-23,Water Bottle,Home & Kitchen,West,Offline,6,4523.17,27139.02,UPI,1150
+279,2026-07-21,Sugar,Groceries,West,Offline,7,7079.47,49556.29,UPI,1059
+280,2026-04-18,Shampoo,Beauty,West,Online,8,23580.08,188640.64,Net Banking,1150
+281,2026-12-04,Smartwatch,Electronics,South,Online,5,6126.33,30631.65,Cash,1217
+282,2026-12-21,Rice Bag,Groceries,South,Offline,7,13405.75,93840.25,Net Banking,1279
+283,2026-07-01,Laptop,Electronics,East,Online,4,16474.28,65897.12,Cash,1023
+284,2026-05-13,Sunscreen,Beauty,North,Offline,2,362.64,725.28,Cash,1262
+285,2026-12-14,Lipstick,Beauty,West,Offline,6,9839.24,59035.44,Cash,1177
+286,2026-02-13,Smartwatch,Electronics,East,Offline,7,23021.63,161151.41,Credit Card,1073
+287,2026-06-28,Bedsheet,Home & Kitchen,North,Offline,4,13075.76,52303.04,Net Banking,1050
+288,2026-12-30,Biscuits,Groceries,North,Online,5,1212.61,6063.05,Credit Card,1012
+289,2026-06-19,Mixer Grinder,Home & Kitchen,West,Online,3,13842.57,41527.71,Net Banking,1237
+290,2026-11-11,Sneakers,Clothing,West,Online,7,9950.0,69650.0,Cash,1231
+291,2026-12-27,Sunscreen,Beauty,South,Online,4,5224.03,20896.12,Credit Card,1296
+292,2026-02-28,Bluetooth Speaker,Electronics,West,Offline,6,5007.15,30042.9,UPI,1251
+293,2026-08-23,Perfume,Beauty,South,Offline,2,8763.32,17526.64,Cash,1153
+294,2026-06-06,Lipstick,Beauty,East,Online,6,3034.76,18208.56,Credit Card,1094
+295,2026-08-05,Cookware Set,Home & Kitchen,South,Offline,3,14412.67,43238.01,Cash,1250
+296,2026-06-11,Shampoo,Beauty,West,Offline,5,3593.38,17966.9,Net Banking,1028
+297,2026-10-15,Mixer Grinder,Home & Kitchen,South,Online,4,20398.88,81595.52,Net Banking,1210
+298,2026-01-16,Biscuits,Groceries,South,Offline,3,2158.5,6475.5,Cash,1150
+299,2026-10-17,Laptop,Electronics,West,Offline,3,19540.43,58621.29,Net Banking,1282
+300,2026-01-22,Face Cream,Beauty,East,Offline,6,13596.88,81581.28,Net Banking,1280
+301,2026-01-17,Sneakers,Clothing,East,Online,5,21882.77,109413.85,Net Banking,1135
+302,2026-10-29,Mixer Grinder,Home & Kitchen,South,Online,4,5325.97,21303.88,UPI,1220
+303,2026-10-19,Dress,Clothing,West,Online,4,20155.47,80621.88,UPI,1273
+304,2026-05-17,Water Bottle,Home & Kitchen,West,Offline,5,7304.4,36522.0,Credit Card,1070
+305,2026-12-31,Rice Bag,Groceries,North,Online,3,6316.96,18950.88,UPI,1127
+306,2026-02-08,Biscuits,Groceries,West,Offline,7,9441.79,66092.53,Credit Card,1207
+307,2026-01-02,Perfume,Beauty,North,Offline,8,8249.5,65996.0,Credit Card,1235
+308,2026-09-11,Mixer Grinder,Home & Kitchen,South,Online,7,20638.71,144470.97,UPI,1166
+309,2026-01-25,Bedsheet,Home & Kitchen,West,Offline,6,22364.45,134186.7,Credit Card,1051
+310,2026-08-08,Rice Bag,Groceries,East,Online,8,11467.3,91738.4,Cash,1068
+311,2026-07-10,Cookware Set,Home & Kitchen,North,Online,6,6334.69,38008.14,Cash,1027
+312,2026-01-01,Tea Pack,Groceries,West,Offline,2,17622.08,35244.16,Cash,1245
+313,2026-06-25,Smartphone,Electronics,West,Offline,1,300.76,300.76,Credit Card,1217
+314,2026-02-22,Sneakers,Clothing,East,Online,7,2324.34,16270.38,Credit Card,1161
+315,2026-12-13,Bedsheet,Home & Kitchen,West,Offline,3,16075.25,48225.75,Cash,1036
+316,2026-04-20,Lipstick,Beauty,East,Online,8,8844.57,70756.56,Cash,1211
+317,2026-03-05,Sunscreen,Beauty,West,Online,2,3586.33,7172.66,Net Banking,1180
+318,2026-05-08,Tea Pack,Groceries,West,Online,5,16151.05,80755.25,UPI,1014
+319,2026-05-03,Cookware Set,Home & Kitchen,West,Offline,5,16189.63,80948.15,Net Banking,1198
+320,2026-06-12,Smartphone,Electronics,South,Online,1,24673.38,24673.38,Cash,1199
+321,2026-02-07,Sunscreen,Beauty,North,Online,8,23865.88,190927.04,Credit Card,1035
+322,2026-07-23,Laptop,Electronics,West,Online,1,23722.13,23722.13,UPI,1257
+323,2026-06-08,Biscuits,Groceries,South,Online,3,7008.95,21026.85,Credit Card,1262
+324,2026-08-12,Jeans,Clothing,North,Offline,2,7823.22,15646.44,Cash,1030
+325,2026-01-29,T-Shirt,Clothing,South,Online,8,15346.19,122769.52,UPI,1090
+326,2026-06-27,Wireless Earbuds,Electronics,West,Online,3,12460.68,37382.04,UPI,1086
+327,2026-08-08,Cookware Set,Home & Kitchen,North,Online,1,8441.77,8441.77,UPI,1269
+328,2026-01-29,Laptop,Electronics,East,Offline,8,12818.47,102547.76,Net Banking,1291
+329,2026-12-12,Jacket,Clothing,West,Offline,2,22367.28,44734.56,Credit Card,1117
+330,2026-07-06,Face Cream,Beauty,East,Online,4,1244.94,4979.76,Net Banking,1077
+331,2026-06-13,T-Shirt,Clothing,South,Online,6,6281.75,37690.5,UPI,1040
+332,2026-09-22,Perfume,Beauty,East,Online,3,5657.31,16971.93,Credit Card,1206
+333,2026-08-22,Smartwatch,Electronics,North,Offline,6,2251.0,13506.0,Credit Card,1189
+334,2026-09-10,Jacket,Clothing,North,Online,8,9270.01,74160.08,Cash,1280
+335,2026-06-27,Jeans,Clothing,East,Offline,1,5901.64,5901.64,Credit Card,1172
+336,2026-05-02,Smartwatch,Electronics,North,Online,4,13292.38,53169.52,Net Banking,1252
+337,2026-09-24,Smartphone,Electronics,North,Online,1,23039.73,23039.73,Net Banking,1191
+338,2026-10-18,Rice Bag,Groceries,East,Online,7,1963.28,13742.96,Credit Card,1223
+339,2026-07-21,Jeans,Clothing,North,Offline,6,23158.44,138950.64,UPI,1163
+340,2026-10-27,Tea Pack,Groceries,West,Online,4,3489.18,13956.72,Credit Card,1080
+341,2026-10-02,Smartphone,Electronics,South,Offline,6,10222.16,61332.96,UPI,1107
+342,2026-12-18,Tea Pack,Groceries,South,Offline,2,2351.48,4702.96,UPI,1021
+343,2026-07-22,Jacket,Clothing,West,Online,4,24213.16,96852.64,Credit Card,1154
+344,2026-10-09,Cookware Set,Home & Kitchen,East,Offline,8,13943.25,111546.0,Cash,1049
+345,2026-04-24,Rice Bag,Groceries,West,Online,1,1635.56,1635.56,Cash,1102
+346,2026-02-03,Tea Pack,Groceries,East,Offline,2,642.82,1285.64,Cash,1228
+347,2026-01-26,T-Shirt,Clothing,North,Online,1,23562.79,23562.79,Cash,1294
+348,2026-03-30,Biscuits,Groceries,South,Online,7,17112.0,119784.0,UPI,1110
+349,2026-11-14,Jacket,Clothing,North,Offline,3,962.77,2888.31,Cash,1152
+350,2026-03-12,Biscuits,Groceries,South,Online,2,7066.42,14132.84,Net Banking,1103
+351,2026-09-06,Shampoo,Beauty,East,Offline,6,12044.14,72264.84,UPI,1290
+352,2026-11-02,Perfume,Beauty,South,Offline,3,748.97,2246.91,Cash,1016
+353,2026-02-21,Mixer Grinder,Home & Kitchen,South,Offline,4,24352.1,97408.4,Cash,1124
+354,2026-03-30,Water Bottle,Home & Kitchen,East,Online,7,8934.64,62542.48,Cash,1122
+355,2026-10-16,Perfume,Beauty,North,Online,6,23694.21,142165.26,Cash,1289
+356,2026-01-29,Sneakers,Clothing,North,Online,8,1045.3,8362.4,Cash,1113
+357,2026-04-14,Bluetooth Speaker,Electronics,South,Online,6,22955.62,137733.72,Cash,1175
+358,2026-03-14,Jacket,Clothing,East,Online,3,14706.57,44119.71,Credit Card,1270
+359,2026-06-15,Mixer Grinder,Home & Kitchen,North,Offline,2,8480.37,16960.74,Cash,1081
+360,2026-10-29,Biscuits,Groceries,North,Online,6,5658.61,33951.66,Cash,1194
+361,2026-10-21,Bedsheet,Home & Kitchen,West,Online,1,23724.82,23724.82,Net Banking,1291
+362,2026-03-14,Smartphone,Electronics,North,Online,2,23423.53,46847.06,UPI,1040
+363,2026-12-10,Jacket,Clothing,North,Online,2,20559.38,41118.76,UPI,1229
+364,2026-02-25,Laptop,Electronics,West,Online,2,8826.98,17653.96,Credit Card,1025
+365,2026-07-13,Biscuits,Groceries,South,Online,7,12377.74,86644.18,UPI,1280
+366,2026-01-18,Rice Bag,Groceries,South,Online,3,11337.06,34011.18,UPI,1011
+367,2026-07-12,Bedsheet,Home & Kitchen,East,Online,6,4335.62,26013.72,Cash,1039
+368,2026-12-01,Face Cream,Beauty,North,Offline,1,10839.95,10839.95,Cash,1223
+369,2026-07-29,T-Shirt,Clothing,East,Offline,4,24362.52,97450.08,UPI,1145
+370,2026-09-09,Cookware Set,Home & Kitchen,East,Online,7,14337.07,100359.49,Cash,1028
+371,2026-11-17,Mixer Grinder,Home & Kitchen,South,Online,5,20615.04,103075.2,Net Banking,1103
+372,2026-08-31,Wireless Earbuds,Electronics,West,Online,5,24428.74,122143.7,Credit Card,1158
+373,2026-07-18,Biscuits,Groceries,South,Offline,2,16082.47,32164.94,Cash,1190
+374,2026-08-27,Tea Pack,Groceries,West,Offline,1,6656.07,6656.07,UPI,1116
+375,2026-06-26,Water Bottle,Home & Kitchen,East,Online,2,2234.11,4468.22,Net Banking,1117
+376,2026-05-01,Face Cream,Beauty,South,Offline,8,14360.59,114884.72,Net Banking,1154
+377,2026-08-18,Smartwatch,Electronics,East,Online,2,23736.44,47472.88,Cash,1086
+378,2026-12-16,Jeans,Clothing,West,Online,7,2051.38,14359.66,Net Banking,1104
+379,2026-10-12,Dress,Clothing,North,Offline,2,2266.98,4533.96,Net Banking,1283
+380,2026-03-18,Bedsheet,Home & Kitchen,South,Online,7,2901.72,20312.04,Cash,1291
+381,2026-10-02,Lipstick,Beauty,East,Online,2,19665.07,39330.14,UPI,1211
+382,2026-07-26,Vacuum Cleaner,Home & Kitchen,South,Offline,1,4387.77,4387.77,Cash,1206
+383,2026-05-18,Smartwatch,Electronics,North,Online,1,18669.17,18669.17,UPI,1011
+384,2026-12-17,Bedsheet,Home & Kitchen,North,Offline,8,21470.05,171760.4,Credit Card,1117
+385,2026-11-06,Jacket,Clothing,South,Offline,5,18247.11,91235.55,Credit Card,1097
+386,2026-09-21,Cooking Oil,Groceries,South,Offline,6,20543.33,123259.98,Cash,1034
+387,2026-04-13,Water Bottle,Home & Kitchen,South,Online,1,4426.06,4426.06,Credit Card,1128
+388,2026-08-26,Smartwatch,Electronics,East,Offline,4,6922.04,27688.16,Net Banking,1064
+389,2026-08-31,Smartphone,Electronics,North,Offline,8,4521.83,36174.64,UPI,1177
+390,2026-03-25,Jacket,Clothing,East,Offline,1,9725.49,9725.49,Cash,1114
+391,2026-12-16,Jeans,Clothing,North,Offline,1,21629.29,21629.29,Credit Card,1243
+392,2026-06-06,Jeans,Clothing,East,Online,5,15247.76,76238.8,UPI,1217
+393,2026-12-13,Tea Pack,Groceries,South,Offline,4,11720.78,46883.12,Net Banking,1300
+394,2026-09-04,Wireless Earbuds,Electronics,North,Offline,5,17141.89,85709.45,Credit Card,1173
+395,2026-09-22,Bedsheet,Home & Kitchen,North,Offline,5,4790.17,23950.85,Cash,1030
+396,2026-06-01,Sunscreen,Beauty,North,Online,1,16419.47,16419.47,UPI,1215
+397,2026-04-24,Biscuits,Groceries,East,Online,6,18191.09,109146.54,Net Banking,1184
+398,2026-03-07,Perfume,Beauty,West,Online,5,2530.32,12651.6,UPI,1287
+399,2026-06-07,Jacket,Clothing,East,Online,6,5660.87,33965.22,Net Banking,1170
+400,2026-11-21,Bedsheet,Home & Kitchen,North,Offline,2,11816.36,23632.72,Credit Card,1242
+401,2026-03-19,Dress,Clothing,East,Offline,5,10386.37,51931.85,Cash,1103
+402,2026-04-03,Vacuum Cleaner,Home & Kitchen,South,Online,6,21573.61,129441.66,Credit Card,1250
+403,2026-04-18,Cookware Set,Home & Kitchen,North,Online,1,11356.13,11356.13,Cash,1296
+404,2026-07-26,Sneakers,Clothing,East,Online,7,15873.84,111116.88,Net Banking,1245
+405,2026-06-14,Rice Bag,Groceries,East,Online,6,23756.71,142540.26,Cash,1010
+406,2026-07-16,Smartphone,Electronics,West,Offline,5,3310.38,16551.9,UPI,1086
+407,2026-11-02,Wireless Earbuds,Electronics,North,Offline,8,18223.01,145784.08,UPI,1223
+408,2026-07-26,Jacket,Clothing,South,Offline,4,4205.6,16822.4,Credit Card,1117
+409,2026-12-31,Jeans,Clothing,West,Online,3,3166.73,9500.19,Credit Card,1193
+410,2026-01-11,Water Bottle,Home & Kitchen,East,Online,2,16373.83,32747.66,Credit Card,1060
+411,2026-03-20,Biscuits,Groceries,South,Online,5,11912.47,59562.35,Cash,1005
+412,2026-02-23,Vacuum Cleaner,Home & Kitchen,East,Offline,3,10528.76,31586.28,Credit Card,1145
+413,2026-09-25,Wireless Earbuds,Electronics,South,Online,4,19471.18,77884.72,Cash,1184
+414,2026-12-19,Tea Pack,Groceries,West,Online,8,22767.88,182143.04,Net Banking,1170
+415,2026-12-09,T-Shirt,Clothing,East,Online,2,20897.28,41794.56,Net Banking,1077
+416,2026-08-22,Bluetooth Speaker,Electronics,East,Online,5,16143.99,80719.95,UPI,1136
+417,2026-07-04,Rice Bag,Groceries,East,Online,1,21320.99,21320.99,UPI,1219
+418,2026-03-29,Wireless Earbuds,Electronics,East,Online,3,16617.54,49852.62,UPI,1184
+419,2026-04-04,Sugar,Groceries,North,Online,6,20392.61,122355.66,Credit Card,1206
+420,2026-11-29,Biscuits,Groceries,North,Offline,8,20017.49,160139.92,Cash,1058
+421,2026-09-05,T-Shirt,Clothing,West,Online,7,22789.55,159526.85,Net Banking,1093
+422,2026-09-07,Sunscreen,Beauty,North,Online,3,12128.68,36386.04,Credit Card,1211
+423,2026-12-14,Rice Bag,Groceries,East,Offline,6,407.77,2446.62,Cash,1174
+424,2026-12-06,Lipstick,Beauty,East,Offline,4,12100.05,48400.2,Net Banking,1077
+425,2026-08-29,Lipstick,Beauty,East,Online,3,12688.63,38065.89,Net Banking,1085
+426,2026-01-26,Smartwatch,Electronics,North,Online,6,24256.61,145539.66,Cash,1282
+427,2026-10-21,Biscuits,Groceries,West,Online,8,11160.3,89282.4,Net Banking,1046
+428,2026-01-10,Biscuits,Groceries,North,Online,8,18656.45,149251.6,Credit Card,1207
+429,2026-10-15,Rice Bag,Groceries,East,Online,5,22263.76,111318.8,Cash,1234
+430,2026-11-14,Bedsheet,Home & Kitchen,East,Online,8,8366.12,66928.96,Net Banking,1187
+431,2026-11-21,Rice Bag,Groceries,East,Online,1,8599.79,8599.79,UPI,1281
+432,2026-07-29,Perfume,Beauty,East,Online,3,12361.31,37083.93,Credit Card,1131
+433,2026-04-08,Shampoo,Beauty,West,Online,7,5468.18,38277.26,UPI,1056
+434,2026-09-16,Rice Bag,Groceries,East,Offline,8,16495.57,131964.56,Cash,1256
+435,2026-04-01,Bluetooth Speaker,Electronics,East,Offline,8,23116.83,184934.64,Cash,1066
+436,2026-12-21,Smartwatch,Electronics,North,Offline,7,24489.57,171426.99,Cash,1141
+437,2026-11-05,Tea Pack,Groceries,North,Offline,3,3540.68,10622.04,UPI,1281
+438,2026-05-29,Water Bottle,Home & Kitchen,West,Online,4,15641.77,62567.08,UPI,1068
+439,2026-10-26,Dress,Clothing,North,Online,6,14100.78,84604.68,Net Banking,1274
+440,2026-01-28,Vacuum Cleaner,Home & Kitchen,East,Online,1,9583.67,9583.67,Credit Card,1103
+441,2026-12-20,Cookware Set,Home & Kitchen,North,Offline,3,21000.61,63001.83,UPI,1105
+442,2026-12-12,Face Cream,Beauty,North,Offline,2,15441.11,30882.22,Cash,1288
+443,2026-12-17,Cooking Oil,Groceries,North,Online,7,9750.11,68250.77,UPI,1283
+444,2026-11-21,Wireless Earbuds,Electronics,North,Online,8,20766.59,166132.72,UPI,1280
+445,2026-12-16,Shampoo,Beauty,West,Offline,8,4517.9,36143.2,Credit Card,1096
+446,2026-10-12,Dress,Clothing,East,Offline,1,10769.84,10769.84,UPI,1067
+447,2026-03-21,Dress,Clothing,North,Online,6,11711.65,70269.9,Credit Card,1079
+448,2026-10-09,Water Bottle,Home & Kitchen,East,Offline,8,19768.71,158149.68,UPI,1038
+449,2026-03-23,Water Bottle,Home & Kitchen,West,Online,2,19677.83,39355.66,Net Banking,1279
+450,2026-12-06,Sunscreen,Beauty,East,Offline,4,22096.58,88386.32,UPI,1170
+451,2026-06-27,Bedsheet,Home & Kitchen,West,Offline,1,2956.58,2956.58,Net Banking,1124
+452,2026-02-28,Lipstick,Beauty,West,Online,6,9596.18,57577.08,Net Banking,1132
+453,2026-06-01,Perfume,Beauty,East,Offline,8,12221.44,97771.52,Cash,1165
+454,2026-04-18,Face Cream,Beauty,East,Online,1,15710.63,15710.63,Cash,1218
+455,2026-06-19,Smartphone,Electronics,South,Online,3,691.45,2074.35,Credit Card,1045
+456,2026-04-27,Wireless Earbuds,Electronics,West,Offline,2,14416.56,28833.12,UPI,1209
+457,2026-12-11,Biscuits,Groceries,South,Offline,6,520.59,3123.54,Credit Card,1274
+458,2026-09-15,Bluetooth Speaker,Electronics,East,Online,2,9006.73,18013.46,Credit Card,1149
+459,2026-12-05,Water Bottle,Home & Kitchen,East,Offline,8,9597.2,76777.6,Credit Card,1243
+460,2026-10-07,Dress,Clothing,West,Online,7,19939.58,139577.06,UPI,1074
+461,2026-10-21,Bedsheet,Home & Kitchen,East,Online,2,1140.15,2280.3,Net Banking,1276
+462,2026-11-27,Face Cream,Beauty,North,Online,6,5372.25,32233.5,Cash,1083
+463,2026-10-18,Jeans,Clothing,North,Online,2,4615.81,9231.62,Credit Card,1282
+464,2026-04-12,Sugar,Groceries,East,Offline,2,6342.12,12684.24,Net Banking,1170
+465,2026-04-10,Cookware Set,Home & Kitchen,West,Online,5,15525.94,77629.7,UPI,1249
+466,2026-08-08,Tea Pack,Groceries,North,Online,6,20211.72,121270.32,Cash,1003
+467,2026-03-10,Cookware Set,Home & Kitchen,West,Offline,5,21018.74,105093.7,UPI,1246
+468,2026-03-31,Biscuits,Groceries,North,Offline,8,13836.63,110693.04,Credit Card,1144
+469,2026-01-10,Dress,Clothing,West,Offline,2,18212.89,36425.78,Credit Card,1298
+470,2026-10-04,Sunscreen,Beauty,West,Online,5,13632.39,68161.95,Net Banking,1077
+471,2026-09-19,Vacuum Cleaner,Home & Kitchen,West,Offline,3,11671.06,35013.18,Credit Card,1204
+472,2026-03-13,Water Bottle,Home & Kitchen,East,Online,3,18954.43,56863.29,Net Banking,1082
+473,2026-09-07,Dress,Clothing,West,Offline,6,1106.45,6638.7,Cash,1033
+474,2026-07-04,Bedsheet,Home & Kitchen,West,Online,4,12995.34,51981.36,Net Banking,1241
+475,2026-09-24,Rice Bag,Groceries,East,Offline,2,17623.03,35246.06,UPI,1135
+476,2026-12-01,Lipstick,Beauty,West,Offline,7,9195.89,64371.23,Credit Card,1265
+477,2026-06-26,Vacuum Cleaner,Home & Kitchen,West,Offline,6,20449.2,122695.2,Net Banking,1247
+478,2026-09-21,Face Cream,Beauty,West,Offline,3,5826.77,17480.31,UPI,1109
+479,2026-08-01,Jeans,Clothing,West,Offline,2,16561.63,33123.26,UPI,1059
+480,2026-07-30,Biscuits,Groceries,South,Online,3,16216.75,48650.25,Credit Card,1125
+481,2026-03-17,Smartphone,Electronics,West,Online,1,22280.86,22280.86,Credit Card,1086
+482,2026-04-21,Cookware Set,Home & Kitchen,South,Online,5,23686.62,118433.1,Net Banking,1242
+483,2026-04-04,Cooking Oil,Groceries,West,Offline,3,19885.94,59657.82,UPI,1086
+484,2026-02-25,Vacuum Cleaner,Home & Kitchen,East,Online,7,9698.0,67886.0,Credit Card,1104
+485,2026-11-11,Lipstick,Beauty,South,Online,2,4517.81,9035.62,Credit Card,1273
+486,2026-10-04,Face Cream,Beauty,East,Offline,3,22559.42,67678.26,Credit Card,1221
+487,2026-09-04,Sunscreen,Beauty,North,Online,7,5814.21,40699.47,Net Banking,1180
+488,2026-04-30,Lipstick,Beauty,East,Offline,3,6437.5,19312.5,Credit Card,1146
+489,2026-01-04,Lipstick,Beauty,South,Offline,4,236.19,944.76,Credit Card,1267
+490,2026-03-21,Smartwatch,Electronics,West,Offline,7,9120.52,63843.64,Net Banking,1300
+491,2026-07-23,Bedsheet,Home & Kitchen,South,Offline,5,24795.79,123978.95,Cash,1212
+492,2026-09-05,Lipstick,Beauty,South,Online,6,14021.44,84128.64,UPI,1158
+493,2026-08-17,Perfume,Beauty,South,Online,2,18720.57,37441.14,Cash,1052
+494,2026-11-22,Dress,Clothing,South,Offline,1,4102.38,4102.38,Credit Card,1047
+495,2026-07-09,Sneakers,Clothing,South,Online,2,6650.99,13301.98,Credit Card,1020
+496,2026-08-13,Biscuits,Groceries,North,Online,3,16043.25,48129.75,Credit Card,1104
+497,2026-12-12,Perfume,Beauty,West,Online,4,15418.23,61672.92,Credit Card,1185
+498,2026-06-30,T-Shirt,Clothing,West,Online,5,19513.85,97569.25,Net Banking,1208
+499,2026-10-14,Shampoo,Beauty,East,Online,2,13784.86,27569.72,UPI,1178
+500,2026-05-14,Cookware Set,Home & Kitchen,West,Offline,7,14415.18,100906.26,Cash,1209
+501,2026-09-20,Face Cream,Beauty,East,Offline,6,23680.69,142084.14,UPI,1276
+502,2026-06-23,Perfume,Beauty,South,Offline,8,19272.18,154177.44,Net Banking,1236
+503,2026-11-21,Face Cream,Beauty,South,Online,5,1782.1,8910.5,Cash,1118
+504,2026-02-17,Vacuum Cleaner,Home & Kitchen,North,Online,5,6281.61,31408.05,Net Banking,1176
+505,2026-10-21,Bluetooth Speaker,Electronics,West,Offline,6,8903.09,53418.54,UPI,1094
+506,2026-04-16,Sneakers,Clothing,West,Online,4,21831.29,87325.16,Cash,1104
+507,2026-02-10,Dress,Clothing,North,Online,2,3084.97,6169.94,Net Banking,1004
+508,2026-10-22,Face Cream,Beauty,South,Offline,6,12359.28,74155.68,UPI,1252
+509,2026-03-07,Dress,Clothing,North,Offline,4,18779.22,75116.88,Credit Card,1270
+510,2026-03-31,Biscuits,Groceries,East,Offline,7,21523.96,150667.72,Net Banking,1062
+511,2026-07-14,Sunscreen,Beauty,North,Online,1,16885.17,16885.17,Credit Card,1167
+512,2026-08-30,Water Bottle,Home & Kitchen,North,Online,5,6004.76,30023.8,UPI,1188
+513,2026-07-10,Sneakers,Clothing,South,Online,7,17547.74,122834.18,UPI,1206
+514,2026-05-19,Vacuum Cleaner,Home & Kitchen,West,Online,4,20373.35,81493.4,Cash,1285
+515,2026-01-05,Biscuits,Groceries,West,Online,3,11877.38,35632.14,Cash,1216
+516,2026-10-18,Cooking Oil,Groceries,North,Offline,5,6349.25,31746.25,Credit Card,1204
+517,2026-11-19,Smartphone,Electronics,East,Online,5,11965.83,59829.15,Credit Card,1231
+518,2026-07-30,Bedsheet,Home & Kitchen,North,Offline,5,8669.09,43345.45,Credit Card,1180
+519,2026-09-19,Shampoo,Beauty,West,Offline,6,8194.75,49168.5,Net Banking,1229
+520,2026-11-24,Smartwatch,Electronics,North,Offline,3,21719.62,65158.86,UPI,1216
+521,2026-04-27,Lipstick,Beauty,South,Online,2,4133.79,8267.58,UPI,1163
+522,2026-07-05,Bedsheet,Home & Kitchen,South,Offline,8,19546.25,156370.0,Net Banking,1212
+523,2026-12-25,Jeans,Clothing,East,Online,4,16584.36,66337.44,Credit Card,1108
+524,2026-08-31,Sneakers,Clothing,East,Online,2,23426.16,46852.32,Credit Card,1014
+525,2026-02-13,Sugar,Groceries,East,Online,5,15490.74,77453.7,Net Banking,1159
+526,2026-03-29,Jeans,Clothing,North,Offline,3,3368.8,10106.4,Credit Card,1018
+527,2026-03-11,Bedsheet,Home & Kitchen,South,Offline,5,13758.78,68793.9,Cash,1234
+528,2026-02-15,Sunscreen,Beauty,North,Offline,8,13537.74,108301.92,Net Banking,1158
+529,2026-09-25,Vacuum Cleaner,Home & Kitchen,North,Online,5,362.84,1814.2,Cash,1177
+530,2026-08-09,Vacuum Cleaner,Home & Kitchen,East,Offline,8,7560.3,60482.4,UPI,1119
+531,2026-08-12,Bluetooth Speaker,Electronics,North,Online,7,22065.84,154460.88,Net Banking,1128
+532,2026-11-17,Sneakers,Clothing,South,Online,5,2072.32,10361.6,Cash,1265
+533,2026-02-05,Perfume,Beauty,North,Offline,7,4781.22,33468.54,Cash,1070
+534,2026-09-09,Mixer Grinder,Home & Kitchen,South,Offline,5,17541.77,87708.85,Cash,1165
+535,2026-05-25,Smartphone,Electronics,East,Online,3,24311.08,72933.24,UPI,1065
+536,2026-04-22,Rice Bag,Groceries,West,Online,3,466.65,1399.95,UPI,1216
+537,2026-03-16,Vacuum Cleaner,Home & Kitchen,North,Offline,1,8323.19,8323.19,Credit Card,1137
+538,2026-05-09,Rice Bag,Groceries,South,Online,4,22402.9,89611.6,Net Banking,1007
+539,2026-01-18,Smartphone,Electronics,South,Offline,4,18466.71,73866.84,Cash,1236
+540,2026-06-09,Bluetooth Speaker,Electronics,West,Offline,7,17067.91,119475.37,UPI,1082
+541,2026-04-12,Bluetooth Speaker,Electronics,East,Offline,8,15999.15,127993.2,UPI,1027
+542,2026-05-22,T-Shirt,Clothing,West,Offline,6,475.19,2851.14,Credit Card,1203
+543,2026-02-15,T-Shirt,Clothing,East,Offline,3,9347.83,28043.49,Cash,1081
+544,2026-03-20,Rice Bag,Groceries,North,Online,1,8952.39,8952.39,Credit Card,1065
+545,2026-01-11,Cooking Oil,Groceries,North,Offline,8,18356.4,146851.2,Net Banking,1184
+546,2026-10-05,Jacket,Clothing,East,Offline,8,14019.72,112157.76,Net Banking,1098
+547,2026-11-03,Shampoo,Beauty,North,Offline,8,6955.58,55644.64,Cash,1036
+548,2026-08-21,Shampoo,Beauty,South,Offline,5,13585.99,67929.95,Credit Card,1260
+549,2026-02-02,Cooking Oil,Groceries,East,Offline,4,8085.28,32341.12,Net Banking,1098
+550,2026-06-14,Sunscreen,Beauty,West,Offline,6,10304.13,61824.78,Credit Card,1050
+551,2026-04-14,Face Cream,Beauty,East,Online,3,21849.97,65549.91,Credit Card,1249
+552,2026-12-26,T-Shirt,Clothing,East,Offline,8,13192.95,105543.6,UPI,1026
+553,2026-02-10,Cookware Set,Home & Kitchen,East,Online,4,16428.16,65712.64,Net Banking,1032
+554,2026-05-17,Water Bottle,Home & Kitchen,South,Offline,1,20608.71,20608.71,Credit Card,1037
+555,2026-09-30,Mixer Grinder,Home & Kitchen,West,Online,2,18156.78,36313.56,Net Banking,1098
+556,2026-11-23,Dress,Clothing,West,Online,7,18678.1,130746.7,UPI,1235
+557,2026-12-03,Rice Bag,Groceries,West,Online,7,12666.85,88667.95,Cash,1274
+558,2026-07-31,Sunscreen,Beauty,North,Offline,6,21136.86,126821.16,Net Banking,1166
+559,2026-08-20,Shampoo,Beauty,West,Offline,5,9064.21,45321.05,Net Banking,1204
+560,2026-06-04,Wireless Earbuds,Electronics,North,Online,3,24835.96,74507.88,Credit Card,1154
+561,2026-09-19,Jeans,Clothing,North,Online,5,22985.89,114929.45,Cash,1049
+562,2026-10-26,Smartwatch,Electronics,North,Online,3,6698.21,20094.63,Cash,1120
+563,2026-06-16,Bedsheet,Home & Kitchen,East,Offline,4,18383.22,73532.88,Net Banking,1089
+564,2026-10-23,Sugar,Groceries,East,Offline,1,18296.66,18296.66,Net Banking,1041
+565,2026-03-03,Laptop,Electronics,North,Offline,7,23263.13,162841.91,Cash,1006
+566,2026-03-18,Rice Bag,Groceries,North,Online,6,13544.25,81265.5,UPI,1258
+567,2026-10-22,Jeans,Clothing,East,Offline,8,18845.72,150765.76,Credit Card,1114
+568,2026-09-01,Tea Pack,Groceries,South,Online,3,8470.59,25411.77,Credit Card,1281
+569,2026-03-08,Tea Pack,Groceries,East,Offline,7,19368.25,135577.75,Cash,1247
+570,2026-09-26,Shampoo,Beauty,South,Offline,4,14073.07,56292.28,Cash,1125
+571,2026-07-31,Laptop,Electronics,South,Offline,2,2901.99,5803.98,Net Banking,1188
+572,2026-03-28,Cookware Set,Home & Kitchen,North,Offline,1,19265.06,19265.06,UPI,1227
+573,2026-07-11,Shampoo,Beauty,South,Online,4,5072.16,20288.64,Cash,1044
+574,2026-12-22,Wireless Earbuds,Electronics,West,Online,5,441.96,2209.8,Credit Card,1157
+575,2026-04-19,Biscuits,Groceries,East,Offline,4,18526.32,74105.28,Cash,1280
+576,2026-12-06,Perfume,Beauty,South,Online,1,9477.51,9477.51,Credit Card,1131
+577,2026-12-02,T-Shirt,Clothing,North,Online,5,1421.82,7109.1,Credit Card,1035
+578,2026-11-29,Tea Pack,Groceries,North,Online,1,7383.14,7383.14,Net Banking,1119
+579,2026-09-30,Sugar,Groceries,East,Offline,8,21682.64,173461.12,Credit Card,1096
+580,2026-09-29,Dress,Clothing,South,Online,1,6260.06,6260.06,UPI,1171
+581,2026-07-01,Biscuits,Groceries,West,Online,6,17139.35,102836.1,UPI,1121
+582,2026-01-16,Perfume,Beauty,East,Offline,7,22271.01,155897.07,UPI,1116
+583,2026-09-24,Jacket,Clothing,South,Online,2,18274.25,36548.5,Cash,1214
+584,2026-06-18,Dress,Clothing,West,Offline,5,22752.41,113762.05,Net Banking,1278
+585,2026-12-28,Jeans,Clothing,West,Online,3,7794.06,23382.18,Cash,1221
+586,2026-03-02,Dress,Clothing,West,Offline,2,13977.77,27955.54,Cash,1163
+587,2026-11-23,T-Shirt,Clothing,North,Offline,7,7653.37,53573.59,UPI,1078
+588,2026-11-10,T-Shirt,Clothing,West,Online,1,19084.94,19084.94,UPI,1291
+589,2026-12-19,Shampoo,Beauty,West,Online,1,9045.61,9045.61,Net Banking,1069
+590,2026-09-09,Lipstick,Beauty,South,Offline,3,21318.02,63954.06,Net Banking,1071
+591,2026-01-08,Jeans,Clothing,West,Online,7,19137.02,133959.14,UPI,1212
+592,2026-08-13,Jeans,Clothing,West,Online,3,23184.87,69554.61,Net Banking,1167
+593,2026-07-14,Cooking Oil,Groceries,South,Offline,1,15237.46,15237.46,UPI,1202
+594,2026-01-22,Lipstick,Beauty,East,Online,8,11476.82,91814.56,Cash,1266
+595,2026-08-14,Sunscreen,Beauty,East,Offline,1,4827.27,4827.27,Net Banking,1156
+596,2026-01-28,Vacuum Cleaner,Home & Kitchen,West,Offline,5,15367.04,76835.2,Cash,1238
+597,2026-06-15,Rice Bag,Groceries,East,Online,3,9887.36,29662.08,Net Banking,1013
+598,2026-12-21,Sneakers,Clothing,West,Offline,2,6327.05,12654.1,Cash,1064
+599,2026-07-16,Wireless Earbuds,Electronics,South,Offline,2,13143.05,26286.1,Cash,1194
+600,2026-12-04,Sunscreen,Beauty,East,Online,6,14180.74,85084.44,Cash,1084
+601,2026-08-17,Jeans,Clothing,East,Offline,5,7807.01,39035.05,UPI,1093
+602,2026-09-12,Smartphone,Electronics,West,Online,5,403.97,2019.85,Net Banking,1279
+603,2026-09-01,Bluetooth Speaker,Electronics,South,Online,4,14762.67,59050.68,Net Banking,1210
+604,2026-10-13,Rice Bag,Groceries,East,Online,5,15532.17,77660.85,Cash,1026
+605,2026-01-17,Jeans,Clothing,East,Offline,1,3719.82,3719.82,UPI,1170
+606,2026-05-26,Wireless Earbuds,Electronics,East,Offline,3,4117.25,12351.75,Cash,1234
+607,2026-07-14,Perfume,Beauty,East,Online,5,8138.26,40691.3,Credit Card,1219
+608,2026-05-21,Face Cream,Beauty,North,Offline,3,3138.38,9415.14,UPI,1270
+609,2026-11-19,Sugar,Groceries,West,Online,1,2821.63,2821.63,Credit Card,1248
+610,2026-11-16,Perfume,Beauty,South,Offline,5,13182.24,65911.2,UPI,1067
+611,2026-11-09,Lipstick,Beauty,South,Offline,8,20218.71,161749.68,Cash,1149
+612,2026-03-02,T-Shirt,Clothing,East,Online,8,15673.97,125391.76,Cash,1213
+613,2026-04-14,Rice Bag,Groceries,North,Offline,4,381.3,1525.2,UPI,1131
+614,2026-06-20,Laptop,Electronics,North,Offline,1,2934.54,2934.54,UPI,1203
+615,2026-06-23,Lipstick,Beauty,East,Online,4,8329.82,33319.28,Net Banking,1243
+616,2026-10-02,Smartphone,Electronics,South,Online,8,22312.25,178498.0,UPI,1237
+617,2026-12-17,Rice Bag,Groceries,North,Offline,1,5285.74,5285.74,UPI,1182
+618,2026-11-17,Smartphone,Electronics,North,Online,6,24592.11,147552.66,Cash,1293
+619,2026-06-11,Sunscreen,Beauty,West,Online,5,17661.13,88305.65,Credit Card,1140
+620,2026-06-04,Rice Bag,Groceries,South,Online,6,11352.47,68114.82,Cash,1269
+621,2026-02-17,Cookware Set,Home & Kitchen,East,Offline,1,19466.98,19466.98,Net Banking,1260
+622,2026-09-26,Smartwatch,Electronics,West,Online,6,23098.56,138591.36,UPI,1168
+623,2026-09-25,T-Shirt,Clothing,West,Online,1,11538.27,11538.27,Credit Card,1003
+624,2026-02-22,Mixer Grinder,Home & Kitchen,East,Offline,8,22240.73,177925.84,UPI,1012
+625,2026-05-22,Perfume,Beauty,West,Offline,4,4894.39,19577.56,UPI,1226
+626,2026-11-15,Laptop,Electronics,West,Online,5,2950.06,14750.3,Credit Card,1106
+627,2026-05-26,Perfume,Beauty,North,Offline,3,23587.62,70762.86,Cash,1088
+628,2026-08-30,Laptop,Electronics,North,Offline,1,3338.84,3338.84,Credit Card,1055
+629,2026-11-02,Rice Bag,Groceries,East,Offline,7,4556.68,31896.76,Net Banking,1183
+630,2026-02-17,Bedsheet,Home & Kitchen,West,Online,8,14237.95,113903.6,Net Banking,1050
+631,2026-03-15,Tea Pack,Groceries,South,Offline,4,23691.46,94765.84,UPI,1187
+632,2026-02-03,Cooking Oil,Groceries,North,Offline,8,12238.92,97911.36,Net Banking,1058
+633,2026-11-06,Vacuum Cleaner,Home & Kitchen,South,Online,5,19221.74,96108.7,Cash,1261
+634,2026-09-30,Smartwatch,Electronics,East,Offline,2,19831.53,39663.06,Net Banking,1206
+635,2026-07-16,Sunscreen,Beauty,West,Online,3,24349.9,73049.7,Credit Card,1175
+636,2026-05-01,Dress,Clothing,South,Offline,6,13658.72,81952.32,Cash,1040
+637,2026-08-16,Sunscreen,Beauty,East,Offline,6,13921.68,83530.08,Cash,1158
+638,2026-12-05,Rice Bag,Groceries,East,Offline,6,12407.95,74447.7,Credit Card,1047
+639,2026-05-30,Jeans,Clothing,East,Online,3,11379.06,34137.18,Net Banking,1296
+640,2026-12-14,Cooking Oil,Groceries,West,Offline,5,14299.88,71499.4,UPI,1223
+641,2026-02-01,Mixer Grinder,Home & Kitchen,East,Offline,3,21327.38,63982.14,UPI,1282
+642,2026-05-01,Wireless Earbuds,Electronics,North,Online,5,21655.42,108277.1,Net Banking,1202
+643,2026-12-06,Vacuum Cleaner,Home & Kitchen,South,Offline,7,13673.46,95714.22,Cash,1244
+644,2026-12-10,Jeans,Clothing,South,Offline,7,3941.26,27588.82,Cash,1069
+645,2026-03-11,Wireless Earbuds,Electronics,East,Online,8,16482.37,131858.96,Credit Card,1071
+646,2026-10-10,Biscuits,Groceries,South,Online,8,12784.43,102275.44,Net Banking,1197
+647,2026-05-02,Cookware Set,Home & Kitchen,West,Offline,1,14490.67,14490.67,UPI,1211
+648,2026-12-27,Lipstick,Beauty,North,Online,1,14246.92,14246.92,UPI,1058
+649,2026-02-10,Sunscreen,Beauty,East,Online,5,11676.91,58384.55,Credit Card,1126
+650,2026-01-06,Rice Bag,Groceries,North,Online,6,13422.33,80533.98,Net Banking,1233
+651,2026-05-31,Sunscreen,Beauty,North,Offline,6,24018.47,144110.82,UPI,1086
+652,2026-10-24,Bluetooth Speaker,Electronics,North,Offline,1,15769.57,15769.57,Cash,1294
+653,2026-09-16,Laptop,Electronics,East,Offline,8,2154.5,17236.0,Credit Card,1143
+654,2026-02-27,Cookware Set,Home & Kitchen,North,Offline,5,453.65,2268.25,Cash,1078
+655,2026-09-28,Tea Pack,Groceries,West,Offline,4,12174.47,48697.88,Credit Card,1176
+656,2026-05-02,Smartphone,Electronics,West,Offline,7,19282.16,134975.12,Net Banking,1086
+657,2026-03-01,Dress,Clothing,North,Online,5,18911.55,94557.75,Credit Card,1086
+658,2026-09-30,Biscuits,Groceries,South,Offline,8,18679.15,149433.2,Cash,1195
+659,2026-08-18,Biscuits,Groceries,North,Online,7,395.39,2767.73,Net Banking,1162
+660,2026-11-30,Face Cream,Beauty,East,Offline,7,15301.09,107107.63,UPI,1172
+661,2026-12-12,Bedsheet,Home & Kitchen,East,Offline,7,11581.6,81071.2,Cash,1100
+662,2026-02-04,Perfume,Beauty,West,Offline,1,16852.77,16852.77,Credit Card,1211
+663,2026-05-26,Bluetooth Speaker,Electronics,East,Offline,6,5563.47,33380.82,UPI,1099
+664,2026-11-23,Wireless Earbuds,Electronics,East,Online,4,23767.18,95068.72,Credit Card,1062
+665,2026-12-23,Bluetooth Speaker,Electronics,West,Offline,3,22410.44,67231.32,Cash,1130
+666,2026-12-21,Vacuum Cleaner,Home & Kitchen,East,Offline,5,19257.04,96285.2,UPI,1132
+667,2026-01-31,T-Shirt,Clothing,North,Online,7,9775.9,68431.3,UPI,1136
+668,2026-04-02,Sneakers,Clothing,East,Offline,4,15296.52,61186.08,Net Banking,1056
+669,2026-05-13,Dress,Clothing,South,Online,2,22823.97,45647.94,Credit Card,1018
+670,2026-03-18,Wireless Earbuds,Electronics,North,Offline,1,22423.16,22423.16,Credit Card,1020
+671,2026-09-21,Tea Pack,Groceries,West,Offline,7,14408.54,100859.78,Net Banking,1245
+672,2026-12-19,Biscuits,Groceries,East,Online,1,9672.15,9672.15,Net Banking,1063
+673,2026-11-20,Lipstick,Beauty,North,Offline,5,10075.31,50376.55,Credit Card,1188
+674,2026-04-01,Perfume,Beauty,East,Offline,5,16230.04,81150.2,Credit Card,1197
+675,2026-11-20,Jacket,Clothing,South,Online,6,12213.94,73283.64,Net Banking,1098
+676,2026-02-02,T-Shirt,Clothing,West,Online,4,12281.89,49127.56,UPI,1256
+677,2026-01-22,Sunscreen,Beauty,East,Online,6,1495.76,8974.56,Net Banking,1061
+678,2026-01-19,Dress,Clothing,South,Online,4,23127.91,92511.64,Cash,1251
+679,2026-11-20,Smartwatch,Electronics,East,Online,3,457.69,1373.07,Credit Card,1158
+680,2026-11-01,Smartwatch,Electronics,West,Online,2,2943.07,5886.14,Cash,1033
+681,2026-12-17,Sneakers,Clothing,North,Offline,6,3107.98,18647.88,Cash,1165
+682,2026-03-14,T-Shirt,Clothing,West,Offline,2,3106.56,6213.12,Net Banking,1087
+683,2026-01-21,Water Bottle,Home & Kitchen,West,Offline,4,23149.32,92597.28,Cash,1052
+684,2026-01-04,Sunscreen,Beauty,West,Online,8,2109.99,16879.92,Cash,1046
+685,2026-11-24,Perfume,Beauty,South,Offline,3,5233.39,15700.17,UPI,1268
+686,2026-09-13,Biscuits,Groceries,West,Online,1,14947.17,14947.17,Credit Card,1155
+687,2026-09-29,Vacuum Cleaner,Home & Kitchen,East,Online,4,3025.94,12103.76,Credit Card,1186
+688,2026-04-10,Lipstick,Beauty,West,Offline,4,6983.02,27932.08,Credit Card,1077
+689,2026-07-06,Biscuits,Groceries,West,Online,1,1445.29,1445.29,UPI,1108
+690,2026-01-27,Tea Pack,Groceries,North,Offline,1,2700.09,2700.09,Cash,1081
+691,2026-10-31,Smartwatch,Electronics,East,Online,4,18062.94,72251.76,UPI,1215
+692,2026-05-02,Jacket,Clothing,West,Online,6,5771.77,34630.62,Net Banking,1103
+693,2026-08-12,Cooking Oil,Groceries,East,Offline,8,1453.05,11624.4,Cash,1111
+694,2026-04-10,Sunscreen,Beauty,West,Offline,6,3496.47,20978.82,UPI,1139
+695,2026-02-26,Jacket,Clothing,West,Online,1,7087.04,7087.04,Net Banking,1235
+696,2026-11-23,Cooking Oil,Groceries,North,Online,5,15130.54,75652.7,Cash,1296
+697,2026-04-21,Shampoo,Beauty,East,Offline,8,21568.76,172550.08,Net Banking,1237
+698,2026-10-24,Mixer Grinder,Home & Kitchen,South,Online,4,8249.67,32998.68,Cash,1077
+699,2026-09-16,Face Cream,Beauty,South,Online,1,24782.71,24782.71,Credit Card,1218
+700,2026-02-12,Sunscreen,Beauty,South,Online,8,12432.6,99460.8,Credit Card,1209
+701,2026-02-16,Jeans,Clothing,North,Offline,4,16226.24,64904.96,Credit Card,1246
+702,2026-03-12,Cookware Set,Home & Kitchen,South,Online,8,11647.64,93181.12,Net Banking,1095
+703,2026-06-20,Vacuum Cleaner,Home & Kitchen,East,Online,7,22346.52,156425.64,Credit Card,1152
+704,2026-01-29,Tea Pack,Groceries,West,Online,6,18420.44,110522.64,UPI,1027
+705,2026-03-31,Smartwatch,Electronics,North,Offline,1,9202.72,9202.72,Credit Card,1288
+706,2026-10-25,Jeans,Clothing,North,Online,2,16261.06,32522.12,Cash,1116
+707,2026-07-10,Bedsheet,Home & Kitchen,North,Offline,5,1456.05,7280.25,UPI,1232
+708,2026-07-08,Sugar,Groceries,East,Offline,5,11354.26,56771.3,Credit Card,1097
+709,2026-02-09,Rice Bag,Groceries,East,Offline,3,7280.48,21841.44,Credit Card,1085
+710,2026-09-24,Mixer Grinder,Home & Kitchen,West,Offline,3,21887.33,65661.99,Credit Card,1151
+711,2026-11-27,Sugar,Groceries,West,Offline,6,10561.24,63367.44,Credit Card,1150
+712,2026-06-25,T-Shirt,Clothing,East,Online,6,10351.12,62106.72,UPI,1249
+713,2026-06-06,Lipstick,Beauty,South,Offline,5,14224.57,71122.85,Cash,1134
+714,2026-05-26,Sneakers,Clothing,North,Offline,1,3793.62,3793.62,Net Banking,1086
+715,2026-12-21,Shampoo,Beauty,North,Online,3,20999.36,62998.08,Cash,1083
+716,2026-07-09,T-Shirt,Clothing,East,Offline,3,11078.13,33234.39,Cash,1106
+717,2026-10-04,Face Cream,Beauty,North,Offline,3,9385.58,28156.74,Cash,1274
+718,2026-08-23,Mixer Grinder,Home & Kitchen,East,Offline,8,19236.1,153888.8,UPI,1080
+719,2026-10-21,Bluetooth Speaker,Electronics,North,Offline,8,22409.84,179278.72,Cash,1290
+720,2026-10-10,Tea Pack,Groceries,East,Offline,1,3571.64,3571.64,Credit Card,1158
+721,2026-01-29,Smartwatch,Electronics,West,Offline,6,2402.78,14416.68,Cash,1299
+722,2026-08-17,Shampoo,Beauty,North,Online,1,2181.38,2181.38,Credit Card,1263
+723,2026-07-04,Cooking Oil,Groceries,South,Offline,1,22720.33,22720.33,Net Banking,1076
+724,2026-06-29,Tea Pack,Groceries,South,Offline,1,7187.79,7187.79,UPI,1229
+725,2026-05-28,Face Cream,Beauty,West,Offline,7,20111.77,140782.39,Cash,1218
+726,2026-09-26,Cooking Oil,Groceries,East,Online,4,7650.46,30601.84,UPI,1034
+727,2026-05-20,Sunscreen,Beauty,East,Online,7,16006.27,112043.89,Net Banking,1090
+728,2026-05-29,Sunscreen,Beauty,West,Online,3,20823.86,62471.58,Net Banking,1022
+729,2026-01-02,Water Bottle,Home & Kitchen,North,Offline,8,5690.55,45524.4,Cash,1135
+730,2026-12-19,Vacuum Cleaner,Home & Kitchen,East,Offline,7,4566.37,31964.59,Cash,1015
+731,2026-10-17,Laptop,Electronics,South,Online,6,14568.54,87411.24,Net Banking,1133
+732,2026-01-30,Rice Bag,Groceries,North,Online,5,4154.9,20774.5,Cash,1164
+733,2026-08-03,Cooking Oil,Groceries,North,Online,1,6889.49,6889.49,UPI,1025
+734,2026-11-03,Bedsheet,Home & Kitchen,East,Online,3,19140.77,57422.31,Cash,1279
+735,2026-10-24,Bedsheet,Home & Kitchen,North,Offline,6,2486.25,14917.5,UPI,1074
+736,2026-03-25,Smartphone,Electronics,North,Offline,8,10358.66,82869.28,Credit Card,1112
+737,2026-02-09,Dress,Clothing,West,Online,2,10491.92,20983.84,Credit Card,1068
+738,2026-08-15,Smartwatch,Electronics,North,Offline,6,3561.45,21368.7,UPI,1089
+739,2026-03-14,Mixer Grinder,Home & Kitchen,East,Online,3,21434.7,64304.1,Cash,1158
+740,2026-02-27,Jeans,Clothing,West,Online,7,17301.37,121109.59,Credit Card,1010
+741,2026-12-04,Biscuits,Groceries,East,Online,2,916.54,1833.08,Credit Card,1241
+742,2026-02-19,Laptop,Electronics,East,Online,5,16722.9,83614.5,Credit Card,1106
+743,2026-05-23,Shampoo,Beauty,West,Offline,1,2360.4,2360.4,UPI,1181
+744,2026-01-08,Dress,Clothing,West,Online,2,20507.7,41015.4,Cash,1099
+745,2026-12-29,Cookware Set,Home & Kitchen,East,Online,4,23019.88,92079.52,Net Banking,1188
+746,2026-07-14,Shampoo,Beauty,South,Online,3,20885.08,62655.24,Net Banking,1110
+747,2026-02-26,Shampoo,Beauty,South,Online,6,3178.02,19068.12,Cash,1254
+748,2026-07-17,Bedsheet,Home & Kitchen,East,Online,6,12393.45,74360.7,UPI,1234
+749,2026-08-08,Perfume,Beauty,South,Online,7,7335.67,51349.69,Cash,1036
+750,2026-07-22,Tea Pack,Groceries,West,Online,8,16835.18,134681.44,Net Banking,1268
+751,2026-02-22,Wireless Earbuds,Electronics,West,Offline,7,17406.42,121844.94,Cash,1034
+752,2026-08-06,Cookware Set,Home & Kitchen,North,Online,7,3156.78,22097.46,Net Banking,1143
+753,2026-11-05,Lipstick,Beauty,North,Offline,6,11948.07,71688.42,Net Banking,1249
+754,2026-09-08,Perfume,Beauty,West,Offline,2,3142.53,6285.06,Net Banking,1119
+755,2026-01-14,T-Shirt,Clothing,East,Online,2,12503.56,25007.12,Cash,1196
+756,2026-12-05,Perfume,Beauty,West,Offline,2,19028.27,38056.54,Net Banking,1239
+757,2026-10-04,Jacket,Clothing,South,Offline,5,13606.71,68033.55,Credit Card,1017
+758,2026-08-15,Rice Bag,Groceries,South,Offline,6,21336.57,128019.42,Net Banking,1019
+759,2026-06-09,Smartphone,Electronics,North,Online,8,10823.96,86591.68,Net Banking,1250
+760,2026-03-22,Bluetooth Speaker,Electronics,South,Offline,8,14100.16,112801.28,Credit Card,1201
+761,2026-01-15,Vacuum Cleaner,Home & Kitchen,South,Offline,5,8080.02,40400.1,Credit Card,1066
+762,2026-06-26,Bedsheet,Home & Kitchen,East,Offline,7,2524.02,17668.14,UPI,1211
+763,2026-10-31,Mixer Grinder,Home & Kitchen,West,Online,4,16237.26,64949.04,Credit Card,1034
+764,2026-01-20,Mixer Grinder,Home & Kitchen,North,Online,1,13506.58,13506.58,Net Banking,1217
+765,2026-10-29,Lipstick,Beauty,South,Offline,1,17429.37,17429.37,Credit Card,1163
+766,2026-02-21,Sugar,Groceries,South,Offline,2,20227.33,40454.66,Cash,1173
+767,2026-08-12,Sugar,Groceries,North,Online,5,9147.02,45735.1,Cash,1255
+768,2026-10-21,Bluetooth Speaker,Electronics,West,Offline,5,1283.53,6417.65,Net Banking,1116
+769,2026-09-29,Face Cream,Beauty,East,Offline,5,1775.02,8875.1,Net Banking,1219
+770,2026-10-04,Jacket,Clothing,East,Offline,5,10879.47,54397.35,UPI,1103
+771,2026-11-18,Biscuits,Groceries,North,Offline,3,22034.32,66102.96,Cash,1296
+772,2026-11-17,Cooking Oil,Groceries,South,Offline,7,23372.43,163607.01,Credit Card,1268
+773,2026-12-17,Jacket,Clothing,South,Online,4,3846.77,15387.08,UPI,1223
+774,2026-05-27,Tea Pack,Groceries,East,Online,7,6746.68,47226.76,Cash,1132
+775,2026-01-15,Shampoo,Beauty,South,Online,2,3834.06,7668.12,Cash,1159
+776,2026-05-20,Biscuits,Groceries,South,Offline,1,5129.56,5129.56,Cash,1015
+777,2026-01-29,Bedsheet,Home & Kitchen,West,Online,8,19577.62,156620.96,Credit Card,1161
+778,2026-02-16,Perfume,Beauty,East,Offline,6,16824.63,100947.78,Net Banking,1072
+779,2026-05-02,T-Shirt,Clothing,East,Offline,8,22125.67,177005.36,Credit Card,1161
+780,2026-02-24,Water Bottle,Home & Kitchen,South,Online,7,5528.41,38698.87,Cash,1110
+781,2026-07-11,Vacuum Cleaner,Home & Kitchen,South,Offline,1,12309.93,12309.93,Credit Card,1163
+782,2026-03-16,Sunscreen,Beauty,South,Online,5,21997.9,109989.5,UPI,1244
+783,2026-12-10,Bedsheet,Home & Kitchen,East,Online,1,17297.99,17297.99,Cash,1130
+784,2026-05-02,Sunscreen,Beauty,North,Offline,2,13419.28,26838.56,Net Banking,1199
+785,2026-05-01,Smartwatch,Electronics,North,Offline,2,23414.43,46828.86,UPI,1108
+786,2026-02-11,Sneakers,Clothing,North,Offline,1,6923.51,6923.51,Net Banking,1242
+787,2026-09-17,Tea Pack,Groceries,South,Online,3,17492.21,52476.63,Credit Card,1181
+788,2026-11-25,Sugar,Groceries,North,Offline,1,19073.19,19073.19,Cash,1228
+789,2026-02-12,T-Shirt,Clothing,South,Online,5,7911.67,39558.35,Credit Card,1081
+790,2026-03-10,Dress,Clothing,West,Offline,6,11342.1,68052.6,UPI,1089
+791,2026-04-04,Perfume,Beauty,North,Online,2,10420.96,20841.92,Net Banking,1194
+792,2026-08-25,Shampoo,Beauty,East,Online,4,22680.44,90721.76,Cash,1135
+793,2026-07-08,T-Shirt,Clothing,South,Offline,5,3816.35,19081.75,Cash,1291
+794,2026-04-15,Wireless Earbuds,Electronics,South,Offline,8,3050.96,24407.68,Cash,1137
+795,2026-11-04,Vacuum Cleaner,Home & Kitchen,South,Online,7,21422.81,149959.67,Cash,1145
+796,2026-05-15,Sneakers,Clothing,West,Offline,3,816.45,2449.35,Cash,1231
+797,2026-06-15,Jacket,Clothing,South,Online,1,11775.15,11775.15,Net Banking,1109
+798,2026-01-27,Biscuits,Groceries,North,Online,2,13969.3,27938.6,UPI,1121
+799,2026-07-15,Tea Pack,Groceries,East,Online,5,12663.1,63315.5,UPI,1203
+800,2026-09-10,Cookware Set,Home & Kitchen,East,Online,5,4329.68,21648.4,UPI,1240
+801,2026-06-10,T-Shirt,Clothing,North,Offline,3,6584.11,19752.33,Credit Card,1066
+802,2026-05-15,Tea Pack,Groceries,North,Offline,5,22579.54,112897.7,UPI,1265
+803,2026-03-19,Vacuum Cleaner,Home & Kitchen,West,Offline,8,19115.52,152924.16,Net Banking,1028
+804,2026-05-14,Jeans,Clothing,East,Online,3,992.97,2978.91,Cash,1240
+805,2026-12-30,Rice Bag,Groceries,South,Online,8,8977.35,71818.8,Net Banking,1235
+806,2026-05-26,Rice Bag,Groceries,West,Online,6,2430.09,14580.54,Cash,1087
+807,2026-02-09,Perfume,Beauty,West,Online,3,10468.83,31406.49,Cash,1256
+808,2026-10-30,Laptop,Electronics,East,Offline,2,9914.83,19829.66,Credit Card,1166
+809,2026-05-18,T-Shirt,Clothing,East,Offline,8,11405.98,91247.84,Credit Card,1169
+810,2026-01-25,Bluetooth Speaker,Electronics,South,Offline,3,5363.03,16089.09,UPI,1166
+811,2026-05-03,Wireless Earbuds,Electronics,South,Online,7,6453.58,45175.06,Net Banking,1046
+812,2026-12-01,Smartphone,Electronics,West,Offline,7,7194.9,50364.3,Cash,1062
+813,2026-02-19,Vacuum Cleaner,Home & Kitchen,South,Offline,3,9040.2,27120.6,UPI,1263
+814,2026-11-04,Sneakers,Clothing,South,Offline,8,6785.14,54281.12,Net Banking,1047
+815,2026-09-20,Tea Pack,Groceries,West,Offline,7,2414.39,16900.73,UPI,1238
+816,2026-02-10,Jeans,Clothing,South,Online,5,11758.66,58793.3,Net Banking,1154
+817,2026-01-25,Jeans,Clothing,North,Online,7,7457.49,52202.43,Credit Card,1024
+818,2026-10-19,Face Cream,Beauty,South,Offline,2,11669.95,23339.9,UPI,1182
+819,2026-08-25,Water Bottle,Home & Kitchen,East,Online,2,18538.85,37077.7,Cash,1094
+820,2026-08-21,Rice Bag,Groceries,East,Offline,5,7917.26,39586.3,Net Banking,1136
+821,2026-11-06,Cookware Set,Home & Kitchen,West,Online,2,18701.03,37402.06,UPI,1055
+822,2026-03-29,Sugar,Groceries,East,Online,7,3005.29,21037.03,Net Banking,1236
+823,2026-12-20,Sugar,Groceries,South,Offline,6,17297.49,103784.94,Net Banking,1155
+824,2026-01-09,Smartphone,Electronics,West,Online,4,2886.62,11546.48,Cash,1014
+825,2026-10-03,Sneakers,Clothing,West,Online,7,21068.03,147476.21,Cash,1045
+826,2026-03-27,Vacuum Cleaner,Home & Kitchen,West,Offline,7,643.24,4502.68,Cash,1228
+827,2026-10-19,Biscuits,Groceries,East,Offline,4,5113.33,20453.32,Net Banking,1027
+828,2026-10-24,Mixer Grinder,Home & Kitchen,East,Offline,7,21230.54,148613.78,UPI,1019
+829,2026-09-28,Biscuits,Groceries,South,Offline,4,17885.83,71543.32,Credit Card,1217
+830,2026-03-01,Perfume,Beauty,East,Offline,7,22239.6,155677.2,Net Banking,1178
+831,2026-08-29,Biscuits,Groceries,East,Online,5,18182.61,90913.05,UPI,1225
+832,2026-05-31,Dress,Clothing,West,Offline,8,3365.85,26926.8,Net Banking,1214
+833,2026-02-14,Vacuum Cleaner,Home & Kitchen,West,Online,5,17298.37,86491.85,Net Banking,1067
+834,2026-09-10,Jeans,Clothing,West,Offline,2,19857.71,39715.42,UPI,1121
+835,2026-07-02,Dress,Clothing,East,Online,6,22034.56,132207.36,Cash,1090
+836,2026-04-27,Face Cream,Beauty,East,Offline,7,2937.84,20564.88,Credit Card,1288
+837,2026-10-13,Sneakers,Clothing,North,Offline,6,19257.41,115544.46,UPI,1078
+838,2026-02-26,Lipstick,Beauty,East,Online,8,19994.77,159958.16,Credit Card,1053
+839,2026-07-05,Face Cream,Beauty,East,Online,2,21784.65,43569.3,Cash,1150
+840,2026-06-21,Sugar,Groceries,South,Online,3,16212.61,48637.83,Cash,1063
+841,2026-08-31,Sneakers,Clothing,South,Online,4,20886.85,83547.4,UPI,1147
+842,2026-08-01,Shampoo,Beauty,East,Offline,6,17908.47,107450.82,UPI,1126
+843,2026-07-31,Dress,Clothing,South,Online,3,20064.04,60192.12,Net Banking,1235
+844,2026-09-22,Perfume,Beauty,East,Offline,3,19276.78,57830.34,Credit Card,1044
+845,2026-01-19,Bedsheet,Home & Kitchen,South,Online,7,1630.56,11413.92,Cash,1295
+846,2026-12-25,Bluetooth Speaker,Electronics,North,Offline,7,22155.99,155091.93,UPI,1161
+847,2026-04-16,Mixer Grinder,Home & Kitchen,North,Online,7,11210.11,78470.77,Net Banking,1177
+848,2026-07-19,Cooking Oil,Groceries,North,Online,1,13482.09,13482.09,Cash,1267
+849,2026-11-22,Perfume,Beauty,West,Online,5,13081.26,65406.3,Cash,1012
+850,2026-09-16,Bluetooth Speaker,Electronics,North,Online,5,18190.08,90950.4,Credit Card,1031
+851,2026-03-05,Bedsheet,Home & Kitchen,North,Online,1,18938.34,18938.34,Net Banking,1153
+852,2026-10-25,Face Cream,Beauty,South,Offline,4,20154.15,80616.6,Cash,1180
+853,2026-09-22,Bedsheet,Home & Kitchen,West,Offline,4,2720.15,10880.6,Cash,1185
+854,2026-02-01,Rice Bag,Groceries,West,Offline,7,2140.48,14983.36,Net Banking,1067
+855,2026-07-26,Cooking Oil,Groceries,South,Online,6,16952.88,101717.28,Net Banking,1136
+856,2026-08-02,Sunscreen,Beauty,South,Offline,8,18319.75,146558.0,Cash,1074
+857,2026-09-20,Shampoo,Beauty,South,Offline,3,24203.99,72611.97,Credit Card,1109
+858,2026-03-02,Biscuits,Groceries,East,Online,6,23050.26,138301.56,Net Banking,1057
+859,2026-06-06,Laptop,Electronics,North,Online,3,3031.78,9095.34,UPI,1156
+860,2026-08-04,Vacuum Cleaner,Home & Kitchen,East,Online,3,19616.43,58849.29,Credit Card,1157
+861,2026-06-28,Cookware Set,Home & Kitchen,West,Offline,1,3145.96,3145.96,Credit Card,1023
+862,2026-09-01,Biscuits,Groceries,North,Offline,6,19555.6,117333.6,Cash,1071
+863,2026-06-16,Sunscreen,Beauty,South,Offline,3,21672.0,65016.0,Credit Card,1210
+864,2026-08-15,Cooking Oil,Groceries,South,Offline,1,23956.18,23956.18,UPI,1046
+865,2026-11-13,T-Shirt,Clothing,North,Online,2,4891.43,9782.86,Credit Card,1292
+866,2026-09-30,Shampoo,Beauty,South,Online,2,16490.53,32981.06,Cash,1010
+867,2026-11-07,Cookware Set,Home & Kitchen,West,Offline,2,20192.33,40384.66,UPI,1206
+868,2026-08-01,Face Cream,Beauty,South,Online,6,10981.73,65890.38,Credit Card,1271
+869,2026-10-05,Vacuum Cleaner,Home & Kitchen,North,Online,2,24496.67,48993.34,Cash,1147
+870,2026-07-28,Jeans,Clothing,North,Online,3,7739.18,23217.54,Cash,1031
+871,2026-02-20,Perfume,Beauty,West,Online,1,7520.81,7520.81,UPI,1073
+872,2026-05-03,Tea Pack,Groceries,North,Offline,2,1391.77,2783.54,Cash,1253
+873,2026-08-26,Lipstick,Beauty,South,Online,5,1609.74,8048.7,Net Banking,1034
+874,2026-10-28,Rice Bag,Groceries,South,Online,1,6802.08,6802.08,Credit Card,1127
+875,2026-11-22,Shampoo,Beauty,North,Offline,8,2189.32,17514.56,Cash,1073
+876,2026-10-12,Water Bottle,Home & Kitchen,West,Online,7,24037.67,168263.69,Net Banking,1022
+877,2026-09-04,Smartwatch,Electronics,North,Online,1,1598.36,1598.36,UPI,1129
+878,2026-10-01,Tea Pack,Groceries,West,Offline,1,4119.27,4119.27,Credit Card,1154
+879,2026-04-18,Smartwatch,Electronics,East,Online,5,21969.15,109845.75,UPI,1176
+880,2026-08-24,Vacuum Cleaner,Home & Kitchen,North,Online,6,8606.58,51639.48,UPI,1009
+881,2026-07-31,T-Shirt,Clothing,South,Online,1,16850.39,16850.39,Net Banking,1202
+882,2026-06-30,Face Cream,Beauty,East,Online,8,16838.92,134711.36,Net Banking,1184
+883,2026-04-09,Cooking Oil,Groceries,East,Online,8,9324.97,74599.76,Net Banking,1005
+884,2026-11-11,T-Shirt,Clothing,North,Offline,4,2340.17,9360.68,UPI,1114
+885,2026-12-27,Sneakers,Clothing,North,Online,5,12371.66,61858.3,Cash,1004
+886,2026-04-10,Sneakers,Clothing,East,Offline,8,4344.88,34759.04,Cash,1034
+887,2026-04-27,Shampoo,Beauty,East,Online,5,23345.73,116728.65,UPI,1099
+888,2026-11-25,Bluetooth Speaker,Electronics,North,Offline,1,23453.47,23453.47,Credit Card,1166
+889,2026-09-22,Biscuits,Groceries,North,Online,8,12439.81,99518.48,Credit Card,1115
+890,2026-04-10,Laptop,Electronics,South,Offline,6,228.47,1370.82,UPI,1042
+891,2026-04-11,Face Cream,Beauty,West,Offline,2,22933.18,45866.36,Cash,1169
+892,2026-01-13,Mixer Grinder,Home & Kitchen,East,Online,8,10855.53,86844.24,UPI,1129
+893,2026-06-20,T-Shirt,Clothing,South,Online,6,20829.69,124978.14,Cash,1038
+894,2026-02-13,Lipstick,Beauty,South,Online,8,14515.47,116123.76,Credit Card,1018
+895,2026-08-15,Tea Pack,Groceries,East,Online,1,22985.98,22985.98,Credit Card,1155
+896,2026-05-31,Sunscreen,Beauty,East,Online,1,14025.53,14025.53,Net Banking,1206
+897,2026-08-26,Bluetooth Speaker,Electronics,South,Online,1,11389.94,11389.94,Net Banking,1052
+898,2026-01-07,Mixer Grinder,Home & Kitchen,South,Offline,4,2789.36,11157.44,Credit Card,1100
+899,2026-11-14,Shampoo,Beauty,North,Offline,7,12086.84,84607.88,Net Banking,1096
+900,2026-08-12,Jeans,Clothing,East,Online,3,7860.5,23581.5,UPI,1160
+901,2026-06-25,Lipstick,Beauty,West,Online,8,7785.99,62287.92,UPI,1189
+902,2026-10-14,Bluetooth Speaker,Electronics,West,Online,4,12726.99,50907.96,Credit Card,1217
+903,2026-12-08,Cookware Set,Home & Kitchen,West,Online,2,8604.64,17209.28,Net Banking,1240
+904,2026-02-23,Perfume,Beauty,North,Offline,7,8282.61,57978.27,Net Banking,1022
+905,2026-04-20,Cooking Oil,Groceries,East,Online,4,11716.77,46867.08,Cash,1247
+906,2026-01-04,Vacuum Cleaner,Home & Kitchen,West,Offline,3,20669.5,62008.5,UPI,1006
+907,2026-04-10,Laptop,Electronics,East,Online,3,7335.35,22006.05,UPI,1023
+908,2026-05-15,Smartphone,Electronics,West,Offline,3,5551.73,16655.19,Cash,1174
+909,2026-05-15,Shampoo,Beauty,West,Online,1,4484.33,4484.33,Credit Card,1011
+910,2026-05-03,Sneakers,Clothing,East,Offline,4,7696.3,30785.2,UPI,1191
+911,2026-03-08,Dress,Clothing,South,Online,2,3696.36,7392.72,Cash,1099
+912,2026-05-06,Sunscreen,Beauty,North,Offline,7,24426.84,170987.88,Credit Card,1097
+913,2026-05-24,Perfume,Beauty,West,Offline,4,1426.15,5704.6,Cash,1261
+914,2026-11-11,Sunscreen,Beauty,West,Online,8,19795.83,158366.64,Credit Card,1086
+915,2026-12-31,Sunscreen,Beauty,North,Offline,8,4557.06,36456.48,UPI,1270
+916,2026-10-26,Biscuits,Groceries,South,Offline,7,15988.83,111921.81,Credit Card,1107
+917,2026-08-06,Jeans,Clothing,South,Online,7,5542.98,38800.86,Net Banking,1293
+918,2026-06-01,Jacket,Clothing,North,Online,3,18815.41,56446.23,Net Banking,1266
+919,2026-08-28,Cookware Set,Home & Kitchen,East,Offline,6,10709.95,64259.7,Net Banking,1210
+920,2026-08-15,Vacuum Cleaner,Home & Kitchen,North,Offline,7,715.48,5008.36,Cash,1136
+921,2026-04-27,Laptop,Electronics,East,Offline,2,19668.25,39336.5,Credit Card,1061
+922,2026-06-18,Laptop,Electronics,East,Online,6,4996.49,29978.94,UPI,1155
+923,2026-05-25,Cookware Set,Home & Kitchen,West,Offline,1,19274.89,19274.89,UPI,1207
+924,2026-04-27,Sugar,Groceries,East,Offline,3,21650.11,64950.33,Cash,1108
+925,2026-06-10,Cooking Oil,Groceries,South,Offline,6,19818.68,118912.08,Cash,1220
+926,2026-10-23,Cooking Oil,Groceries,South,Offline,1,9430.03,9430.03,Cash,1157
+927,2026-12-18,Smartwatch,Electronics,North,Offline,4,10536.77,42147.08,Net Banking,1276
+928,2026-06-19,Bedsheet,Home & Kitchen,East,Online,3,3926.91,11780.73,Net Banking,1196
+929,2026-06-18,Sneakers,Clothing,East,Offline,4,11921.96,47687.84,Net Banking,1156
+930,2026-11-05,Smartphone,Electronics,East,Online,1,20679.22,20679.22,Net Banking,1014
+931,2026-05-30,Jeans,Clothing,East,Offline,5,5226.72,26133.6,Credit Card,1233
+932,2026-07-30,Laptop,Electronics,East,Online,6,21506.71,129040.26,Net Banking,1081
+933,2026-04-16,Smartphone,Electronics,South,Offline,2,9785.92,19571.84,Cash,1106
+934,2026-09-15,Vacuum Cleaner,Home & Kitchen,South,Online,5,14728.55,73642.75,Net Banking,1142
+935,2026-11-06,T-Shirt,Clothing,West,Offline,2,20632.11,41264.22,Cash,1270
+936,2026-02-16,Water Bottle,Home & Kitchen,South,Offline,8,14445.71,115565.68,UPI,1234
+937,2026-11-13,Bedsheet,Home & Kitchen,South,Online,7,6303.46,44124.22,Net Banking,1235
+938,2026-03-22,Cooking Oil,Groceries,East,Offline,1,6068.41,6068.41,UPI,1276
+939,2026-10-11,Mixer Grinder,Home & Kitchen,West,Offline,7,24810.5,173673.5,Credit Card,1189
+940,2026-04-17,Wireless Earbuds,Electronics,North,Offline,8,4204.49,33635.92,Credit Card,1237
+941,2026-04-10,Wireless Earbuds,Electronics,South,Offline,6,18674.34,112046.04,Net Banking,1020
+942,2026-08-26,Laptop,Electronics,East,Online,6,16790.36,100742.16,Net Banking,1237
+943,2026-05-23,Wireless Earbuds,Electronics,West,Offline,3,11822.61,35467.83,Cash,1088
+944,2026-07-20,Bluetooth Speaker,Electronics,East,Online,5,3191.37,15956.85,Cash,1040
+945,2026-01-18,Laptop,Electronics,West,Offline,6,4530.71,27184.26,Cash,1227
+946,2026-11-03,Bluetooth Speaker,Electronics,East,Offline,5,11155.27,55776.35,Credit Card,1025
+947,2026-01-09,Cooking Oil,Groceries,West,Offline,4,5079.64,20318.56,Net Banking,1015
+948,2026-02-19,Laptop,Electronics,West,Online,4,23972.76,95891.04,Cash,1086
+949,2026-04-08,Smartwatch,Electronics,East,Offline,6,14095.15,84570.9,Cash,1278
+950,2026-06-15,Biscuits,Groceries,East,Online,4,2736.54,10946.16,Cash,1008
+951,2026-02-03,Tea Pack,Groceries,East,Offline,4,11523.52,46094.08,UPI,1189
+952,2026-09-13,Wireless Earbuds,Electronics,West,Offline,5,19211.87,96059.35,Credit Card,1275
+953,2026-12-23,Shampoo,Beauty,North,Online,6,24537.26,147223.56,Net Banking,1069
+954,2026-11-08,Cookware Set,Home & Kitchen,North,Offline,2,8444.12,16888.24,Net Banking,1196
+955,2026-03-05,Shampoo,Beauty,East,Online,1,15447.08,15447.08,UPI,1122
+956,2026-06-01,Cooking Oil,Groceries,East,Online,3,9425.64,28276.92,Cash,1078
+957,2026-06-18,Cooking Oil,Groceries,East,Online,8,18507.47,148059.76,Cash,1143
+958,2026-06-19,Mixer Grinder,Home & Kitchen,South,Offline,1,5802.35,5802.35,UPI,1125
+959,2026-07-15,Dress,Clothing,East,Online,4,15240.77,60963.08,UPI,1094
+960,2026-01-27,Rice Bag,Groceries,East,Offline,2,23846.16,47692.32,Cash,1105
+961,2026-08-07,T-Shirt,Clothing,West,Online,4,12734.87,50939.48,Net Banking,1160
+962,2026-06-05,Jeans,Clothing,West,Offline,3,15185.7,45557.1,UPI,1296
+963,2026-07-04,Cooking Oil,Groceries,North,Offline,2,23780.23,47560.46,Net Banking,1194
+964,2026-09-04,Sneakers,Clothing,South,Offline,7,19032.08,133224.56,Credit Card,1196
+965,2026-08-26,Rice Bag,Groceries,North,Online,3,6506.56,19519.68,UPI,1233
+966,2026-08-29,Vacuum Cleaner,Home & Kitchen,South,Online,6,3502.74,21016.44,Cash,1080
+967,2026-08-01,T-Shirt,Clothing,East,Offline,8,10173.43,81387.44,Net Banking,1192
+968,2026-03-05,Biscuits,Groceries,North,Online,7,22136.49,154955.43,Net Banking,1290
+969,2026-09-08,Jeans,Clothing,South,Offline,6,12789.25,76735.5,UPI,1030
+970,2026-07-05,Biscuits,Groceries,West,Online,8,959.24,7673.92,Credit Card,1076
+971,2026-10-24,Water Bottle,Home & Kitchen,South,Online,5,6260.63,31303.15,Cash,1007
+972,2026-04-07,Wireless Earbuds,Electronics,South,Offline,2,13011.57,26023.14,Net Banking,1085
+973,2026-02-15,Tea Pack,Groceries,North,Offline,5,18374.94,91874.7,Credit Card,1294
+974,2026-01-04,Cookware Set,Home & Kitchen,North,Online,7,17505.32,122537.24,Cash,1252
+975,2026-08-09,Wireless Earbuds,Electronics,East,Offline,7,16397.58,114783.06,Cash,1091
+976,2026-02-26,Cookware Set,Home & Kitchen,West,Online,8,4631.41,37051.28,Net Banking,1291
+977,2026-04-09,Jeans,Clothing,West,Online,3,20248.55,60745.65,UPI,1210
+978,2026-07-13,Sugar,Groceries,East,Online,2,7398.83,14797.66,Credit Card,1142
+979,2026-02-21,Laptop,Electronics,East,Online,8,12181.34,97450.72,Credit Card,1032
+980,2026-01-04,Mixer Grinder,Home & Kitchen,East,Online,4,13106.13,52424.52,Net Banking,1267
+981,2026-12-16,Vacuum Cleaner,Home & Kitchen,South,Offline,7,8480.1,59360.7,UPI,1162
+982,2026-06-19,Jacket,Clothing,South,Offline,1,24385.1,24385.1,Credit Card,1002
+983,2026-05-24,Biscuits,Groceries,West,Online,2,21738.23,43476.46,Cash,1189
+984,2026-11-23,Sugar,Groceries,South,Offline,4,177.91,711.64,UPI,1009
+985,2026-07-24,Mixer Grinder,Home & Kitchen,North,Offline,4,15208.4,60833.6,Credit Card,1179
+986,2026-12-31,Biscuits,Groceries,East,Offline,5,15218.63,76093.15,Cash,1267
+987,2026-06-04,Lipstick,Beauty,East,Online,8,19940.84,159526.72,Net Banking,1087
+988,2026-12-04,Rice Bag,Groceries,South,Online,4,5369.86,21479.44,Credit Card,1055
+989,2026-04-23,Rice Bag,Groceries,West,Offline,7,19181.09,134267.63,UPI,1244
+990,2026-10-22,Smartphone,Electronics,South,Online,6,21811.32,130867.92,Credit Card,1176
+991,2026-05-29,Biscuits,Groceries,South,Online,4,6551.44,26205.76,Credit Card,1058
+992,2026-06-10,Laptop,Electronics,West,Online,6,3272.69,19636.14,Net Banking,1296
+993,2026-06-13,Laptop,Electronics,East,Online,7,24498.25,171487.75,UPI,1065
+994,2026-08-24,Lipstick,Beauty,West,Online,7,328.79,2301.53,UPI,1075
+995,2026-03-16,Cookware Set,Home & Kitchen,South,Offline,3,15076.49,45229.47,Credit Card,1164
+996,2026-04-21,Water Bottle,Home & Kitchen,East,Offline,8,15813.82,126510.56,Net Banking,1150
+997,2026-04-26,Rice Bag,Groceries,North,Online,4,21216.94,84867.76,Credit Card,1092
+998,2026-06-22,Biscuits,Groceries,North,Online,1,13743.78,13743.78,Net Banking,1243
+999,2026-04-10,Vacuum Cleaner,Home & Kitchen,South,Online,5,7130.87,35654.35,Net Banking,1050
+1000,2026-10-23,Jacket,Clothing,East,Offline,8,16400.39,131203.12,Cash,1227

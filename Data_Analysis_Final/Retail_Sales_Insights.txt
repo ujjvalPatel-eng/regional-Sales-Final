@@ -1,0 +1,11 @@
+Retail Sales Analysis – Key Insights
+
+1. Biscuits emerged as the best-selling product, recording the highest sales among the products analyzed.
+
+2. Groceries and Beauty were the top two product categories in terms of sales performance.
+
+3. The East region generated the highest sales, making it the leading region in overall sales performance.
+
+4. The West region recorded the lowest sales among the regions, indicating an opportunity to review and strengthen regional sales strategies.
+
+5. Grocery sales experienced a notable increase between March and April, suggesting a seasonal or period-specific sales spike.
