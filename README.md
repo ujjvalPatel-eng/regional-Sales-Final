@@ -121,10 +121,10 @@ These slicers allow users to filter and analyze the data dynamically.
 
 This project demonstrates how SQL and Power BI can be used to analyze retail sales data and generate meaningful business insights.
 
-The analysis helps identify top-performing products, profitable regions, category trends, and customer purchasing behavior. The interactive Power BI dashboard enables users to explore sales performance through dynamic filters and visualizations.
+The analysis helps identify top-performing products, regional sales performance, category trends, and customer purchasing behavior. The interactive Power BI dashboard enables users to explore sales performance through dynamic filters and visualizations.
 
 The project provides practical experience in data analysis, SQL querying, KPI development, dashboard design, and business intelligence.
 
 ## Author
 
-Data Analyst
+Ujjval Patel
